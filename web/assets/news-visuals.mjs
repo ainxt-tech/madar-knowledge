@@ -56,12 +56,21 @@ export function classifyNews(item={}){
 }
 function hash(value){let h=2166136261;for(const c of String(value??'')){h=Math.imul(h^c.charCodeAt(0),16777619)}return h>>>0}
 export const NEWS_IMAGES=Object.freeze(Object.values(topics).map(t=>t.image).filter(Boolean));
+export const OMAN_IMAGES=Object.freeze(['oman-classroom','oman-robotics','oman-research','oman-fair','oman-campus','oman-chemistry','oman-environment','oman-astronomy','oman-solar']);
+const localPools={
+ weather:['oman-environment','oman-research'],marine:['oman-environment','oman-research'],astronomy:['oman-astronomy','oman-classroom'],space:['oman-astronomy','oman-robotics'],chemistry:['oman-chemistry','oman-research'],physics:['oman-solar','oman-classroom','oman-chemistry'],biology:['oman-research','oman-environment'],research:['oman-research','oman-campus','oman-chemistry'],robotics:['oman-robotics','oman-classroom','oman-solar'],education:['oman-classroom','oman-campus','oman-fair'],math:['oman-campus','oman-classroom'],energy:['oman-solar','oman-classroom'],medicine:['oman-research','oman-chemistry'],earth:['oman-environment','oman-solar'],nature:['oman-environment','oman-research'],events:['oman-fair','oman-classroom','oman-robotics'],technology:['oman-robotics','oman-solar','oman-campus'],campus:['oman-campus','oman-classroom','oman-research'],general:['oman-classroom','oman-campus','oman-research']
+};
 export function selectNewsVisuals(items){
  const recent=[], result=[];let previousPalette=-1;
  for(const item of items){
   if(!item||item.kind&&item.kind!=='news'){result.push(null);continue}
   const explicit=headlineTopic(item),topic=classifyNews(item),entry=topics[topic],label=explicit?entry.label:'مستجدات من المصدر';
-  const image=explicit&&entry.image&&!recent.includes(entry.image)?entry.image:null;
+  let image=explicit&&entry.image&&!recent.includes(entry.image)?entry.image:null;
+  if(norm(item.country)==='عمان'){
+   const primary=localPools[topic]||localPools.general,start=hash(item.id||item.url||item.title)%primary.length;
+   const ordered=[...primary.slice(start),...primary.slice(0,start)];
+   image=ordered.find(x=>!recent.includes(x))||null;
+  }
   let palette=hash(item.id||item.url||item.title)%8;if(palette===previousPalette)palette=(palette+1)%8;previousPalette=palette;
   result.push({topic,label,mark:entry.mark,image,palette});
   recent.push(image);if(recent.length>5)recent.shift();

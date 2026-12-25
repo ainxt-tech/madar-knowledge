@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import {readFile,stat} from 'node:fs/promises';
-import {classifyNews,selectNewsVisuals,NEWS_IMAGES} from '../web/assets/news-visuals.mjs';
+import {classifyNews,selectNewsVisuals,NEWS_IMAGES,OMAN_IMAGES} from '../web/assets/news-visuals.mjs';
 import {parseFeed,fetchOne,findFeedLinks,checkSource,FEEDS,directoryFeed,articleURL} from './radar.mjs';
 import {registry,sources} from './registry.mjs';
+import {MODES,HUBS,getResourceProfile,resourceMode,resourcePriority,RESOURCE_PROFILE_COUNT} from '../web/assets/resource-details.mjs';
 assert(sources.length>=170);assert(FEEDS.length>=13);assert.equal(registry.catalog.length-sources.length,151);
 assert.equal(new Set(FEEDS.map(f=>f.id)).size,FEEDS.length);
 for(const f of FEEDS){assert(articleURL(f.url,f));if(f.id.startsWith('source-'))assert(sources.some(s=>s.id===f.id));}
@@ -43,4 +44,13 @@ assert.equal(NEWS_IMAGES.length,18);
 for(const name of NEWS_IMAGES)assert((await stat('web/assets/news/'+name+'.webp')).size>1000);
 assert((await stat('web/assets/opportunity-oman.webp')).size>1000);
 assert(html.includes('type="module"'));
+for(const name of OMAN_IMAGES)assert((await stat('web/assets/news/'+name+'.webp')).size>1000);
+const oman=selectNewsVisuals([{id:'oman-1',country:'عُمان',title:'تكريم المشاريع العلمية للطلبة'},{id:'oman-2',country:'عُمان',title:'احتفاء بالابتكار الطلابي'}]);
+assert(oman.every(v=>v.image.startsWith('oman-')));assert.notEqual(oman[0].image,oman[1].image);
+const learningResources=registry.catalog.filter(x=>HUBS[x.kind]);
+assert.equal(learningResources.length,RESOURCE_PROFILE_COUNT);
+assert.equal(RESOURCE_PROFILE_COUNT,67);
+for(const r of learningResources){const p=getResourceProfile(r);assert(p&&p.description.length>50&&p.activity.length>20&&p.teacher.length>20&&p.setup.length>3,r.title);assert(MODES[p.mode]);assert(HUBS[r.kind].includes(resourceMode(r)));assert((await stat('web/assets/'+p.image+'.webp')).size>1000)}
+assert.equal(resourcePriority(learningResources.find(x=>x.title==='Science Buddies')),0);
+assert.equal(getResourceProfile(learningResources.find(x=>x.title==='Science Buddies')).mode,'project');
 console.log('PASS: source registry, URL policy, XML, redirect limits, official-feed discovery, safe DOM, Pages-relative resources and CSP.');

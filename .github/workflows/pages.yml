@@ -31,17 +31,23 @@ jobs:
         run: npm test
       - name: Refresh all approved sources
         run: npm run update
+      - name: Build static site
+        run: npm run build
+      - name: Mirror site to branch publishing root
+        run: |
+          cp _site/index.html _site/app.css _site/app.js _site/.nojekyll _site/robots.txt .
+          mkdir -p assets data
+          cp -a _site/assets/. assets/
+          cp _site/data/catalog.json data/catalog.json
       - name: Persist the latest verified snapshot
         run: |
           git config user.name "madar-radar[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/news.json
+          git add -- data/news.json data/catalog.json index.html app.css app.js assets .nojekyll robots.txt
           if ! git diff --cached --quiet; then
             git commit -m "تحديث بيانات مرصد المعرفة"
             git push origin HEAD:main
           fi
-      - name: Build static site
-        run: npm run build
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

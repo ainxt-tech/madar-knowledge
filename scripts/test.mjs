@@ -26,7 +26,7 @@ assert.deepEqual(findFeedLinks('<link rel="alternate" type="application/rss+xml"
 let seen=[];const r=await checkSource(f,async(u,opts)=>{seen.push(u);assert.equal(opts.redirect,'manual');return u.endsWith('/rss.xml')?new Response(rss,{headers:{'Content-Type':'application/rss+xml'}}):new Response('<link rel="alternate" type="application/rss+xml" href="/rss.xml">')});assert(r.ok);assert.equal(seen.length,2);
 seen=[];const bad=await checkSource(f,async(u)=>{seen.push(u);return new Response(null,{status:302,headers:{Location:'https://evil.example/'}})});assert(!bad.ok);assert.equal(seen.length,1);
 const news=await checkSource(f,async(u)=>u.endsWith('/news')?new Response('<article><time datetime="'+iso+'"></time><h2><a href="/news/discovery">New Science Discovery</a></h2></article>'):new Response('<a href="/news">News</a>'));assert(news.ok);
-const js=await readFile('web/app.js','utf8');assert(!/\.innerHTML|\.outerHTML|document\.write\(|\beval\(|new Function\(/.test(js));assert(js.includes("fetch('./data/news.json'"));assert(js.includes("fetch('./data/catalog.json'"));assert(!js.includes('تعذّر الرصد'));
+const js=await readFile('web/app.js','utf8');assert(!/\.innerHTML|\.outerHTML|document\.write\(|\beval\(|new Function\(/.test(js));assert(js.includes("fetchJSON('./data/news.json'"));assert(js.includes("fetchJSON('./data/catalog.json'"));assert(!js.includes('تعذّر الرصد'));
 const html=await readFile('web/index.html','utf8');assert(!html.includes('src="/app.js"'));assert(html.includes('Content-Security-Policy'));
 const data=JSON.parse(await readFile('data/news.json','utf8'));assert(data.meta.total>=183&&data.meta.total<=rosterSize);assert(data.items.every(x=>x.url.startsWith('https://')));
 // Photos must reflect explicit headline evidence, never a generic publisher image.
@@ -53,4 +53,10 @@ assert.equal(RESOURCE_PROFILE_COUNT,67);
 for(const r of learningResources){const p=getResourceProfile(r);assert(p&&p.description.length>50&&p.activity.length>20&&p.teacher.length>20&&p.setup.length>3,r.title);assert(MODES[p.mode]);assert(HUBS[r.kind].includes(resourceMode(r)));assert((await stat('web/assets/'+p.image+'.webp')).size>1000)}
 assert.equal(resourcePriority(learningResources.find(x=>x.title==='Science Buddies')),0);
 assert.equal(getResourceProfile(learningResources.find(x=>x.title==='Science Buddies')).mode,'project');
+const css=await readFile('web/app.css','utf8');
+assert(html.includes('viewport-fit=cover'));assert(html.includes('id="mobileMenu"'));assert(html.includes('aria-controls="nav"'));
+assert(html.includes('id="filterOptions"'));assert(html.includes('aria-controls="filterOptions"'));
+assert(js.includes('new AbortController()'));assert(!js.includes('signal:AbortSignal.timeout('));assert(js.includes('function closeDetailDialog'));
+assert(css.includes('@media(max-width:1050px)'));assert(css.includes('@media(max-width:600px)'));assert(css.includes('safe-area-inset-left'));
+assert(css.includes('.nav.menu-open .nav-inner'));assert(css.includes('.filters:not(.filters-open) .filter-options'));
 console.log('PASS: source registry, URL policy, XML, redirect limits, official-feed discovery, safe DOM, Pages-relative resources and CSP.');

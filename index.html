@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'">
-<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="مَدار المعرفة، مرصد عالمي للعلوم والتعليم والابتكار والفرص.">
 <meta name="color-scheme" content="light"><title>مَدار المعرفة | عالم من المعرفة وأفق من الفرص</title>
-<link rel="stylesheet" href="./app.css?v=3">
-<script type="module" src="./app.js?v=3"></script>
+<link rel="stylesheet" href="./app.css?v=4">
+<script type="module" src="./app.js?v=4"></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -15,7 +15,7 @@
   <div class="hero-shade"></div>
   <div class="masthead shell">
     <a href="#home" class="brand" aria-label="مَدار المعرفة، الرئيسية"><span class="brand-mark" aria-hidden="true"><span>◈</span></span><span><b>مَدار المعرفة</b><small dir="ltr">MADAR AL-MA'RIFA</small></span></a>
-    <div class="top-actions"><button type="button" id="favoriteBtn" class="top-btn"><span class="small-icon" aria-hidden="true">☆</span> المفضلة <span id="favCount">0</span></button><button type="button" class="icon-btn" id="focusSearch" aria-label="بحث"><span class="search-icon" aria-hidden="true"></span></button></div>
+    <div class="top-actions"><button type="button" id="favoriteBtn" class="top-btn" aria-label="المفضلة"><span class="small-icon" aria-hidden="true">☆</span><span class="favorite-label">المفضلة</span><span id="favCount">0</span></button><button type="button" class="icon-btn" id="focusSearch" aria-label="بحث"><span class="search-icon" aria-hidden="true"></span></button></div>
   </div>
   <div class="hero-content">
     <h1>مَدار المعرفة</h1>
@@ -24,7 +24,9 @@
     <form id="heroSearch" class="searchbar" role="search"><label class="sr-only" for="globalSearch">ابحث في مدار المعرفة</label><input id="globalSearch" name="q" type="search" maxlength="120" placeholder="ابحث عن خبر، تجربة، أداة أو فرصة…" autocomplete="off"><button type="submit" aria-label="ابحث"><span class="search-icon" aria-hidden="true"></span></button></form>
   </div>
 </header>
-<nav class="nav" aria-label="التنقل الرئيسي"><div class="shell nav-inner" id="nav">
+<nav class="nav" aria-label="التنقل الرئيسي">
+  <div class="shell mobile-nav-bar"><button type="button" id="mobileMenu" class="mobile-menu" aria-expanded="false" aria-controls="nav"><span class="menu-lines" aria-hidden="true"></span><span>القائمة</span></button><span class="mobile-route" id="mobileRoute">الرئيسية</span><a class="mobile-home" href="#home" aria-label="الرئيسية">⌂</a></div>
+  <div class="shell nav-inner" id="nav">
   <a href="#home" data-route="home" class="current">⌂ الرئيسية</a><a href="#radar" data-route="radar">◉ المرصد العالمي</a><a href="#lab" data-route="lab">⌬ المختبر العالمي</a><a href="#research" data-route="research">◈ الأبحاث</a><a href="#innovation" data-route="innovation">✦ الابتكار</a><a href="#opportunity" data-route="opportunity">▣ الفرص والفعاليات</a><a href="#oman" data-route="oman">عُمان</a><a href="#visual" data-route="visual">▤ المكتبة المرئية</a>
 </div></nav>
 <main id="main" class="shell">
@@ -55,11 +57,14 @@
     <div id="specialPanel"></div>
     <div id="filters" class="filters" aria-label="تصفية المحتوى">
       <label class="filter-search"><span>ابحث</span><input id="filterText" type="search" maxlength="120" placeholder="ابحث بالعنوان أو الموضوع…"></label>
+      <button type="button" id="filterToggle" class="filter-toggle" aria-expanded="false" aria-controls="filterOptions"><span aria-hidden="true">☷</span> <span id="filterToggleText">الفلاتر</span></button>
+      <div id="filterOptions" class="filter-options">
       <label><span>التخصص</span><select id="filterTopic"></select></label>
       <label><span>المنطقة</span><select id="filterRegion"></select></label><label><span>الدولة</span><select id="filterCountry"></select></label>
       <label><span>اللغة</span><select id="filterLanguage"></select></label>
       <label><span>الوصول</span><select id="filterAccess"></select></label>
       <button id="resetFilters" type="button" class="reset">مسح الفلاتر</button>
+      </div>
     </div>
     <div class="result-header"><span id="resultCount" aria-live="polite"></span><label class="sort"><span>الترتيب</span><select id="sort"><option value="default">الافتراضي</option><option value="alpha">الاسم</option><option value="date">الأحدث</option></select></label></div>
     <div class="catalog-grid" id="results"></div>

@@ -169,3 +169,67 @@
 دولي|دولي|متعدد|UNESCO-UNEVOC|https://connect.unevoc.unesco.org/|التعليم والتدريب المهني
 عُمان|العالم العربي|عربي / إنجليزي|جامعة صحار|https://www.su.edu.om/|التعليم والأبحاث
 عُمان|العالم العربي|عربي|جريدة عُمان|https://www.omandaily.om/|العلوم والتعليم
+دولي|دولي|إنجليزي|Phys.org|https://phys.org/|العلوم العامة
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Science News|https://www.sciencenews.org/|العلوم العامة
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Quanta Magazine|https://www.quantamagazine.org/|الرياضيات والفيزياء
+أستراليا|أوقيانوسيا|إنجليزي|ScienceAlert|https://www.sciencealert.com/|العلوم العامة
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Live Science|https://www.livescience.com/|العلوم العامة
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Space.com|https://www.space.com/|الفلك والفضاء
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Astronomy Magazine|https://www.astronomy.com/|الفلك والفضاء
+كندا|أمريكا الشمالية|إنجليزي|Universe Today|https://www.universetoday.com/|الفلك والفضاء
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Eos (AGU)|https://eos.org/|البيئة والأرض
+بريطانيا|أوروبا|إنجليزي|Physics World|https://physicsworld.com/|الفيزياء
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Science News Explores|https://www.snexplores.org/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|The Hechinger Report|https://hechingerreport.org/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|The 74|https://www.the74million.org/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|EdSurge|https://www.edsurge.com/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Education Next|https://www.educationnext.org/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Getting Smart|https://www.gettingsmart.com/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|TeachThought|https://www.teachthought.com/|التربية
+بريطانيا|أوروبا|إنجليزي|Teacher Toolkit|https://www.teachertoolkit.co.uk/|التربية
+بريطانيا|أوروبا|إنجليزي|Teachwire|https://www.teachwire.net/|التربية
+الهند|آسيا|إنجليزي|EdTechReview|https://www.edtechreview.in/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Tech & Learning|https://www.techlearning.com/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Caltech|https://www.caltech.edu/|الأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|UC Berkeley News|https://news.berkeley.edu/|الأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|University of Michigan|https://news.umich.edu/|الأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Washington University St Louis|https://source.washu.edu/|الأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Futurity|https://www.futurity.org/|الأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|UC Irvine|https://news.uci.edu/|الأبحاث
+كندا|أمريكا الشمالية|إنجليزي|University of British Columbia|https://news.ubc.ca/|الأبحاث
+اليابان|آسيا|إنجليزي|Kyoto University|https://www.kyoto-u.ac.jp/|الأبحاث
+دولي|دولي|عربي|أخبار الأمم المتحدة — التعليم|https://news.un.org/|التربية
+نيوزيلندا|أوقيانوسيا|إنجليزي|Science Media Centre NZ|https://www.sciencemediacentre.co.nz/|العلوم العامة
+جنوب أفريقيا|أفريقيا|إنجليزي|SANBI|https://www.sanbi.org/|البيئة والأرض
+السويد|أوروبا|سويدي|Forskning.se|https://forskning.se/|الأبحاث
+دولي|دولي|إنجليزي|PLOS Biology|https://journals.plos.org/|الأبحاث
+دولي|دولي|إنجليزي|eLife|https://elifesciences.org/|الأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Society for Science|https://www.societyforscience.org/|المسابقات والابتكار
+بريطانيا|أوروبا|إنجليزي|Science Media Centre UK|https://www.sciencemediacentre.org/|العلوم العامة
+دولي|دولي|إنجليزي|Open Education Global|https://www.oeglobal.org/|التربية
+بريطانيا|أوروبا|إنجليزي|Maths Careers|https://www.mathscareers.org.uk/|الرياضيات
+دولي|دولي|إنجليزي|Mongabay|https://news.mongabay.com/|البيئة والأرض
+دولي|دولي|إنجليزي|Dialogue Earth|https://dialogue.earth/|البيئة والأرض
+بريطانيا|أوروبا|إنجليزي|Carbon Brief|https://www.carbonbrief.org/|البيئة والأرض
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Renewable Energy World|https://www.renewableenergyworld.com/|الطاقة
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|IEEE Spectrum|https://spectrum.ieee.org/|الابتكار والهندسة
+بريطانيا|أوروبا|إنجليزي|Robotics and Automation News|https://roboticsandautomationnews.com/|الابتكار والهندسة
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|MIT Technology Review|https://www.technologyreview.com/|الابتكار والهندسة
+بولندا|أوروبا|بولندي|Science in Poland (Nauka w Polsce)|https://scienceinpoland.pl/|الأبحاث
+سنغافورة|آسيا|إنجليزي|Asian Scientist Magazine|https://www.asianscientist.com/|العلوم العامة
+الهند|آسيا|إنجليزي|Mongabay India|https://india.mongabay.com/|البيئة والأرض
+أستراليا|أوقيانوسيا|إنجليزي|Australian Geographic|https://www.australiangeographic.com.au/|العلوم العامة
+نيوزيلندا|أوقيانوسيا|إنجليزي|Education Hub|https://theeducationhub.org.nz/|التربية
+جنوب أفريقيا|أفريقيا|إنجليزي|Research ICT Africa|https://researchictafrica.net/|الأبحاث
+البرازيل|أمريكا اللاتينية|برتغالي|SciELO em Perspectiva|https://blog.scielo.org/|الأبحاث
+المكسيك|أمريكا اللاتينية|إسباني|Ciencia UANL|https://cienciauanl.uanl.mx/|الأبحاث
+الأرجنتين|أمريكا اللاتينية|إسباني|Agencia CyTA|https://www.agenciacyta.org.ar/|العلوم العامة
+باراغواي|أمريكا اللاتينية|إسباني|Ciencia del Sur|https://cienciasdelsur.com/|العلوم العامة
+تشيلي|أمريكا اللاتينية|إسباني|Ciencia en Chile|https://www.cienciaenchile.cl/|العلوم العامة
+إسبانيا|أوروبا|إسباني|EDUCACIÓN 3.0|https://www.educaciontrespuntocero.com/|التربية
+ألمانيا|أوروبا|ألماني|Scinexx|https://www.scinexx.de/|العلوم العامة
+إيطاليا|أوروبا|إيطالي|Scienza in rete|https://www.scienzainrete.it/|العلوم العامة
+إيطاليا|أوروبا|إيطالي|INAF Media|https://www.media.inaf.it/|الفلك والفضاء
+بريطانيا|أوروبا|إنجليزي|Institute of Physics|https://www.iop.org/|الفيزياء
+دولي|دولي|إنجليزي|World Robot Olympiad|https://wro-association.org/|المسابقات والابتكار
+دولي|أوروبا|إنجليزي|European Science Education Research Association|https://www.esera.org/|التربية

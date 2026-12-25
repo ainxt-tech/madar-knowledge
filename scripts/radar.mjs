@@ -1,3 +1,4 @@
+import {EXTRA_FEEDS} from './extra-feeds.mjs';
 const FEEDS=Object.freeze([
  {id:'admoedu',name:'Abu Dhabi Media Office — Education',url:'https://www.mediaoffice.abudhabi/en/education/rss/',hosts:['www.mediaoffice.abudhabi','mediaoffice.abudhabi'],country:'الإمارات',region:'العالم العربي',category:'التربية',photo:'education',language:'إنجليزي'},
  {id:'unevoc',name:'UNESCO-UNEVOC',url:'https://connect.unevoc.unesco.org/unevoc_news.xml',hosts:['connect.unevoc.unesco.org','unevoc.unesco.org'],country:'دولي',region:'دولي',category:'التربية',photo:'education',language:'إنجليزي'},
@@ -7,26 +8,41 @@ const FEEDS=Object.freeze([
  {id:'sdscience',name:'ScienceDaily',url:'https://www.sciencedaily.com/rss/top/science.xml',hosts:['www.sciencedaily.com','sciencedaily.com'],country:'الولايات المتحدة',region:'أمريكا الشمالية',category:'العلوم العامة',photo:'research',language:'إنجليزي'},
  {id:'sdenv',name:'ScienceDaily',url:'https://www.sciencedaily.com/rss/top/environment.xml',hosts:['www.sciencedaily.com','sciencedaily.com'],country:'الولايات المتحدة',region:'أمريكا الشمالية',category:'البيئة والأرض',photo:'plant',language:'إنجليزي'},
  {id:'mit',name:'MIT News',url:'https://news.mit.edu/rss/research',hosts:['news.mit.edu'],country:'الولايات المتحدة',region:'أمريكا الشمالية',category:'الأبحاث',photo:'research',language:'إنجليزي'},
- {id:'bbc',name:'BBC Science',url:'https://feeds.bbci.co.uk/news/science_and_environment/rss.xml',hosts:['www.bbc.co.uk','www.bbc.com','bbc.com','bbc.co.uk'],country:'بريطانيا',region:'أوروبا',category:'العلوم العامة',photo:'science',language:'إنجليزي'},
- {id:'bbcar',name:'BBC عربي',url:'https://feeds.bbci.co.uk/arabic/science-and-tech/rss.xml',hosts:['www.bbc.co.uk','www.bbc.com','bbc.com','bbc.co.uk'],country:'بريطانيا',region:'أوروبا',category:'العلوم والتقنية',photo:'science',language:'عربي'},
+ {id:'bbc',name:'BBC Science',url:'https://feeds.bbci.co.uk/news/science_and_environment/rss.xml',hosts:['feeds.bbci.co.uk','www.bbc.co.uk','www.bbc.com','bbc.com','bbc.co.uk'],country:'بريطانيا',region:'أوروبا',category:'العلوم العامة',photo:'science',language:'إنجليزي'},
+ {id:'bbcar',name:'BBC عربي',url:'https://feeds.bbci.co.uk/arabic/science-and-tech/rss.xml',hosts:['feeds.bbci.co.uk','www.bbc.co.uk','www.bbc.com','bbc.com','bbc.co.uk'],country:'بريطانيا',region:'أوروبا',category:'العلوم والتقنية',photo:'science',language:'عربي'},
  {id:'nature',name:'Nature',url:'https://www.nature.com/nature.rss',hosts:['www.nature.com','nature.com'],country:'بريطانيا',region:'أوروبا',category:'الأبحاث',photo:'research',language:'إنجليزي'},
  {id:'scidev',name:'SciDev.Net',url:'https://www.scidev.net/global/feed/',hosts:['www.scidev.net','scidev.net'],country:'دولي',region:'دولي',category:'العلوم والتنمية',photo:'plant',language:'إنجليزي'},
- {id:'esa',name:'ESA',url:'https://www.esa.int/rssfeed/Our_Activities/Space_Science',hosts:['www.esa.int','esa.int'],country:'أوروبا',region:'أوروبا',category:'الفلك والفضاء',photo:'science',language:'إنجليزي'}
+ {id:'esa',name:'ESA',url:'https://www.esa.int/rss/latest-news-homepage.rss',hosts:['www.esa.int','esa.int'],country:'أوروبا',region:'أوروبا',category:'الفلك والفضاء',photo:'science',language:'إنجليزي'}
+,...EXTRA_FEEDS
 ]);
 
-const MAX_BYTES=700000;
+const MAX_BYTES=1600000;
 const clean=s=>String(s??'').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/<[^>]{0,2048}>/g,' ').replace(/&(#x[0-9a-f]{1,6}|#\d{1,7}|amp|lt|gt|quot|apos|nbsp);/gi,(m,x)=>{const table={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};if(x[0]!=='#')return table[x.toLowerCase()]??' ';const n=x[1].toLowerCase()==='x'?parseInt(x.slice(2),16):parseInt(x.slice(1),10);return Number.isInteger(n)&&n>31&&n<=0x10ffff&&!(n>=0xd800&&n<=0xdfff)?String.fromCodePoint(n):' '}).replace(/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/g,' ').replace(/\s+/g,' ').trim();
 function extract(block,tags){for(const tag of tags){const m=new RegExp('<'+tag+'(?:\\s[^>]*)?>([\\s\\S]*?)<\\/'+tag+'\\s*>','i').exec(block);if(m)return clean(m[1])}return ''}
-function articleURL(s,feed){try{const u=new URL(s,feed.url);if(u.protocol!=='https:'||u.username||u.password||u.port||!feed.hosts.includes(u.hostname))return null;u.hash='';for(const k of [...u.searchParams.keys()])if(k.startsWith('utm_')||['ref','ocid','fbclid','gclid'].includes(k))u.searchParams.delete(k);return u.href.length<=1500?u.href:null}catch{return null}}
+function articleURL(s,feed){if(typeof s!=='string'||!s.trim())return null;try{const u=new URL(s,feed.url);if(u.protocol!=='https:'||u.username||u.password||u.port||!feed.hosts.includes(u.hostname))return null;u.hash='';for(const k of [...u.searchParams.keys()])if(k.startsWith('utm_')||['ref','ocid','fbclid','gclid'].includes(k))u.searchParams.delete(k);return u.href.length<=1500?u.href:null}catch{return null}}
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return (h>>>0).toString(36)}
 export function parseFeed(xml,feed,now=Date.now()){
- if(typeof xml!=='string'||xml.length>MAX_BYTES||/<!DOCTYPE|<!ENTITY/i.test(xml)||!/<(?:rss|feed|rdf:RDF)(?:\s|>)/i.test(xml))return [];
+ if(typeof xml!=='string'||xml.length>MAX_BYTES||/<!DOCTYPE|<!ENTITY/i.test(xml)||!/^\s*(?:<\?xml[^>]{0,1000}\?>\s*)?(?:(?:<!--[\s\S]{0,3000}?-->|<\?xml-stylesheet[^>]{0,1000}\?>)\s*)*<(?:rss|feed|rdf:RDF)(?:\s|>)/i.test(xml))return [];
  const out=[];const blocks=xml.matchAll(/<(item|entry)(?:\s[^>]{0,2048})?>([\s\S]*?)<\/\1\s*>/gi);
- for(const m of blocks){if(out.length>=12)break;const b=m[2];if(b.length>90000)continue;const title=extract(b,['title']).slice(0,230);let link=extract(b,['link']);if(!link){const lm=/<link\b[^>]{0,2048}\bhref=["']([^"']{1,1500})["'][^>]*>/i.exec(b);if(lm)link=clean(lm[1])}const url=articleURL(link,feed);const rawDate=extract(b,['pubDate','published','updated','dc:date']);const stamp=Date.parse(rawDate);if(title.length<4||!url||!Number.isFinite(stamp)||stamp>now+86400000||stamp<now-1000*60*60*24*180)continue;const date=new Date(stamp).toISOString();out.push({id:'feed-'+feed.id+'-'+hash(url),title,desc:'عنوان من '+feed.name+'؛ اقرأ التفاصيل الكاملة في المصدر الأصلي.',url,date,source:feed.name,country:feed.country,region:feed.region,category:feed.category,type:feed.category==='الأبحاث'?'الأبحاث':feed.category==='التربية'?'التعليم':'العلوم',language:feed.language,photo:feed.photo,live:true})}
+ for(const m of blocks){if(out.length>=12)break;const b=m[2];if(b.length>90000)continue;const title=extract(b,['title']).slice(0,230);let link=extract(b,['link']);if(!link){for(const tag of b.match(/<link\b[^>]{0,2048}>/gi)||[]){const rel=attr(tag,'rel');if(rel&&rel!=='alternate')continue;const href=attr(tag,'href');if(href){link=href;break}}}const url=articleURL(link,feed);const rawDate=extract(b,['pubDate','published','updated','dc:date']);const stamp=Date.parse(rawDate.replace(/(\d)\s+T\s*(\d)/,'$1T$2').replace(/(\d)\s+Z$/,'$1Z'));if(title.length<4||!url||!Number.isFinite(stamp)||stamp>now+86400000||stamp<now-1000*60*60*24*180)continue;const date=new Date(stamp).toISOString();out.push({id:'feed-'+feed.id+'-'+hash(url),title,desc:'عنوان من '+feed.name+'؛ اقرأ التفاصيل الكاملة في المصدر الأصلي.',url,date,source:feed.name,country:feed.country,region:feed.region,category:feed.category,type:feed.category==='الأبحاث'?'الأبحاث':feed.category==='التربية'?'التعليم':'العلوم',language:feed.language,photo:feed.photo,live:true})}
  return out
 }
 async function boundedText(response,maxBytes=MAX_BYTES){const declared=Number(response.headers.get('content-length')||0);if(declared>maxBytes)throw Error('limit');if(!response.body)throw Error('missing');const reader=response.body.getReader();const decoder=new TextDecoder('utf-8');let read=0,text='';try{while(true){const a=await reader.read();if(a.done)break;read+=a.value.byteLength;if(read>maxBytes){await reader.cancel();throw Error('limit')}text+=decoder.decode(a.value,{stream:true})}text+=decoder.decode();return text}catch(e){try{await reader.cancel()}catch{}throw e}}
-export async function fetchOne(feed,fetcher=fetch){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),4200);try{const r=await fetcher(feed.url,{method:'GET',redirect:'manual',headers:{Accept:'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9'},signal:controller.signal});const contentType=r.headers.get('content-type')||'';if(!r.ok||r.status>=300||/text\/html|application\/json/i.test(contentType))throw Error('not feed');const xml=await boundedText(r);const items=parseFeed(xml,feed);return {id:feed.id,ok:items.length>0,items}}catch{return {id:feed.id,ok:false,items:[]}}finally{clearTimeout(timeout)}}
+// Only approved HTTPS hostnames, even after redirects; never trust arbitrary feed links.
+export async function fetchOne(feed,fetcher=fetch){
+ const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),8000);
+ try{
+  let url=articleURL(feed.url,feed);
+  if(!url)throw Error('host not allowed');
+  for(let hop=0;hop<3;hop++){
+   const r=await fetcher(url,{method:'GET',redirect:'manual',headers:{Accept:'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9','User-Agent':'MadarKnowledge/1.1 (educational news index)'},signal:controller.signal});
+   if(r.status>=300&&r.status<400){const loc=r.headers.get('location');const next=loc?articleURL(new URL(loc,url).href,feed):null;await r.body?.cancel();if(!next||next===url||hop===2)throw Error('redirect refused');url=next;continue}
+   if(!r.ok){await r.body?.cancel();throw Error('not feed')}
+   const xml=await boundedText(r);const items=parseFeed(xml,{...feed,url});return {id:feed.id,ok:items.length>0,items}
+  }
+  throw Error('redirect limit')
+ }catch{return {id:feed.id,ok:false,items:[]}}finally{clearTimeout(timeout)}
+}
 const PHOTO_FOR=t=>/الفضاء|الفلك/.test(t)?'science':/البيئة|المناخ|الأرض/.test(t)?'plant':/التعليم|التربية/.test(t)?'education':'research';
 function directoryFeed(x){
  const u=new URL(x.url),host=u.hostname;

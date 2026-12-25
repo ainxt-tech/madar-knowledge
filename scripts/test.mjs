@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {readFile,stat} from 'node:fs/promises';
+import {classifyNews,selectNewsVisuals,NEWS_IMAGES} from '../web/assets/news-visuals.mjs';
 import {parseFeed,fetchOne,findFeedLinks,checkSource,FEEDS,directoryFeed,articleURL} from './radar.mjs';
 import {registry,sources} from './registry.mjs';
 assert(sources.length>=170);assert(FEEDS.length>=13);assert.equal(registry.catalog.length-sources.length,151);
@@ -27,4 +28,19 @@ const news=await checkSource(f,async(u)=>u.endsWith('/news')?new Response('<arti
 const js=await readFile('web/app.js','utf8');assert(!/\.innerHTML|\.outerHTML|document\.write\(|\beval\(|new Function\(/.test(js));assert(js.includes("fetch('./data/news.json'"));assert(js.includes("fetch('./data/catalog.json'"));assert(!js.includes('تعذّر الرصد'));
 const html=await readFile('web/index.html','utf8');assert(!html.includes('src="/app.js"'));assert(html.includes('Content-Security-Policy'));
 const data=JSON.parse(await readFile('data/news.json','utf8'));assert(data.meta.total>=183&&data.meta.total<=rosterSize);assert(data.items.every(x=>x.url.startsWith('https://')));
+// Photos must reflect explicit headline evidence, never a generic publisher image.
+assert.equal(classifyNews({title:'US storms leave thousands without power'}),'weather');
+assert.equal(classifyNews({title:'100 million crabs on Christmas Island'}),'marine');
+assert.equal(classifyNews({title:'منطقة تشكل النجوم والمجرات'}),'astronomy');
+assert.equal(classifyNews({title:'العواصف والفيضانات في المنطقة'}),'weather');
+assert.equal(classifyNews({title:'معلمون يتحدثون عن التعليم المدرسي'}),'education');
+assert.equal(classifyNews({title:'يحذر علماء من سرطان البحر'}),'marine');
+const visualCases=[{title:'Storm warnings',id:'1'},{title:'Another storm',id:'2'},{title:'Galaxies discovered',id:'3'},{title:'Unrelated headline',category:'العلوم العامة',id:'4'}];
+const visuals=selectNewsVisuals(visualCases);
+assert.equal(visuals[0].image,'weather');assert.equal(visuals[1].image,null);assert.equal(visuals[2].image,'astronomy');assert.equal(visuals[3].image,null);
+assert.equal(selectNewsVisuals([{title:'General headline',category:'العلوم والتقنية'}])[0].image,null);
+assert.equal(NEWS_IMAGES.length,18);
+for(const name of NEWS_IMAGES)assert((await stat('web/assets/news/'+name+'.webp')).size>1000);
+assert((await stat('web/assets/opportunity-oman.webp')).size>1000);
+assert(html.includes('type="module"'));
 console.log('PASS: source registry, URL policy, XML, redirect limits, official-feed discovery, safe DOM, Pages-relative resources and CSP.');

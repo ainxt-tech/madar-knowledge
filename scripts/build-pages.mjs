@@ -1,0 +1,12 @@
+import {mkdir,cp,readFile,writeFile,rm} from 'node:fs/promises';
+import {registry} from './registry.mjs';
+const json=JSON.parse(await readFile('data/news.json','utf8'));
+if(!Array.isArray(json.items)||!Array.isArray(json.meta?.sources))throw Error('Invalid news snapshot');
+await rm('_site',{recursive:true,force:true});
+await mkdir('_site/data',{recursive:true});
+for(const name of ['index.html','app.js','app.css','assets'])await cp('web/'+name,'_site/'+name,{recursive:true});
+await writeFile('_site/data/catalog.json',JSON.stringify(registry));
+await writeFile('_site/data/news.json',JSON.stringify(json));
+await writeFile('_site/.nojekyll','');
+await writeFile('_site/robots.txt','User-agent: *\nAllow: /\nDisallow: /data/\n');
+console.log('Built',registry.catalog.length,'resources/sources,',json.items.length,'automatically monitored headlines');

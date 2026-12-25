@@ -1,0 +1,4 @@
+_site/
+*.tmp
+node_modules/
+.env*

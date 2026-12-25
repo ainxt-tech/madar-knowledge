@@ -1,0 +1,171 @@
+# country|region|language|name|url|topic
+عُمان|العالم العربي|عربي|وزارة التربية والتعليم|https://www.moe.gov.om/|التعليم والتربية
+عُمان|العالم العربي|عربي|وزارة التعليم العالي والبحث العلمي والابتكار|https://www.moheri.gov.om/|الأبحاث والابتكار
+عُمان|العالم العربي|عربي / إنجليزي|جامعة السلطان قابوس|https://www.squ.edu.om/|العلوم والأبحاث
+عُمان|العالم العربي|عربي / إنجليزي|جامعة التقنية والعلوم التطبيقية|https://www.utas.edu.om/|التعليم والابتكار
+عُمان|العالم العربي|عربي|وكالة الأنباء العُمانية|https://omannews.gov.om/|العلوم والتعليم
+عُمان|العالم العربي|عربي|هيئة البيئة|https://www.ea.gov.om/|البيئة
+عُمان|العالم العربي|عربي|المتحف الوطني|https://www.nm.gov.om/|المتاحف
+السعودية|العالم العربي|عربي / إنجليزي|KAUST|https://www.kaust.edu.sa/|العلوم والأبحاث
+السعودية|العالم العربي|عربي|KACST|https://www.kacst.gov.sa/|العلوم والابتكار
+السعودية|العالم العربي|عربي|موهبة|https://www.mawhiba.org/|الفرص والابتكار
+السعودية|العالم العربي|عربي|وزارة التعليم|https://www.moe.gov.sa/|التعليم والتربية
+الإمارات|العالم العربي|عربي / إنجليزي|جامعة خليفة|https://www.ku.ac.ae/|العلوم والأبحاث
+الإمارات|العالم العربي|عربي / إنجليزي|مركز محمد بن راشد للفضاء|https://www.mbrsc.ae/|الفلك والفضاء
+الإمارات|العالم العربي|عربي|وزارة التربية والتعليم|https://www.moe.gov.ae/|التعليم والتربية
+قطر|العالم العربي|عربي / إنجليزي|مؤسسة قطر|https://www.qf.org.qa/|التعليم والابتكار
+قطر|العالم العربي|عربي / إنجليزي|جامعة قطر|https://www.qu.edu.qa/|العلوم والأبحاث
+الكويت|العالم العربي|عربي / إنجليزي|مؤسسة الكويت للتقدم العلمي|https://www.kfas.org/|العلوم والابتكار
+الكويت|العالم العربي|عربي / إنجليزي|جامعة الكويت|https://www.ku.edu.kw/|التعليم والأبحاث
+البحرين|العالم العربي|عربي / إنجليزي|جامعة البحرين|https://www.uob.edu.bh/|العلوم والأبحاث
+مصر|العالم العربي|عربي|أكاديمية البحث العلمي والتكنولوجيا|https://www.asrt.sci.eg/|العلوم والابتكار
+مصر|العالم العربي|عربي / إنجليزي|بنك المعرفة المصري|https://www.ekb.eg/|التعليم والأبحاث
+الأردن|العالم العربي|عربي / إنجليزي|الجمعية العلمية الملكية|https://www.rss.jo/|العلوم والابتكار
+الأردن|العالم العربي|عربي / إنجليزي|جامعة العلوم والتكنولوجيا الأردنية|https://www.just.edu.jo/|العلوم والأبحاث
+المغرب|العالم العربي|فرنسي / عربي|جامعة محمد السادس متعددة التخصصات|https://www.um6p.ma/|العلوم والأبحاث
+تونس|العالم العربي|عربي / فرنسي|وزارة التعليم العالي والبحث العلمي|https://www.mes.tn/|العلوم والأبحاث
+الجزائر|العالم العربي|عربي / فرنسي|وزارة التعليم العالي والبحث العلمي|https://www.mesrs.dz/|العلوم والأبحاث
+العراق|العالم العربي|عربي|وزارة التعليم العالي والبحث العلمي|https://mohesr.gov.iq/|العلوم والأبحاث
+لبنان|العالم العربي|إنجليزي|الجامعة الأمريكية في بيروت|https://www.aub.edu.lb/|العلوم والأبحاث
+فلسطين|العالم العربي|عربي / إنجليزي|جامعة بيرزيت|https://www.birzeit.edu/|التعليم والأبحاث
+السودان|العالم العربي|عربي / إنجليزي|جامعة الخرطوم|https://uofk.edu/|العلوم والأبحاث
+اليمن|العالم العربي|عربي|جامعة صنعاء|https://su.edu.ye/|التعليم والأبحاث
+ليبيا|العالم العربي|عربي|جامعة طرابلس|https://uot.edu.ly/|العلوم والأبحاث
+موريتانيا|العالم العربي|عربي / فرنسي|جامعة نواكشوط|https://www.una.mr/|العلوم والأبحاث
+الصومال|العالم العربي|صومالي / إنجليزي|Somali National University|https://snu.edu.so/|التعليم والأبحاث
+جيبوتي|العالم العربي|فرنسي|Université de Djibouti|https://www.univ.edu.dj/|التعليم والأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|NASA|https://science.nasa.gov/|الفلك والفضاء
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|NASA JPL|https://www.jpl.nasa.gov/|الفلك والفضاء
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|NSF|https://www.nsf.gov/|العلوم والأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|MIT News|https://news.mit.edu/|العلوم والابتكار
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|ScienceDaily|https://www.sciencedaily.com/|العلوم العامة
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Science|https://www.science.org/|العلوم والأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|APS|https://www.aps.org/|الفيزياء
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|AMS|https://www.ams.org/|الرياضيات
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|SIAM|https://www.siam.org/|الرياضيات
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|NOAA|https://www.noaa.gov/|البيئة والأرض
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|USGS|https://www.usgs.gov/|علوم الأرض
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|EurekAlert!|https://www.eurekalert.org/|العلوم والأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Stanford News|https://news.stanford.edu/|العلوم والتعليم
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Harvard Gazette|https://news.harvard.edu/gazette/|العلوم والتعليم
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Smithsonian|https://www.si.edu/|العلوم والمتاحف
+كندا|أمريكا الشمالية|إنجليزي / فرنسي|National Research Council|https://nrc.canada.ca/|العلوم والأبحاث
+كندا|أمريكا الشمالية|إنجليزي / فرنسي|Canadian Space Agency|https://www.asc-csa.gc.ca/|الفلك والفضاء
+كندا|أمريكا الشمالية|إنجليزي|McGill University|https://www.mcgill.ca/newsroom/|العلوم والأبحاث
+بريطانيا|أوروبا|إنجليزي|Nature|https://www.nature.com/|العلوم والأبحاث
+بريطانيا|أوروبا|إنجليزي|Royal Society|https://royalsociety.org/|العلوم والأبحاث
+بريطانيا|أوروبا|إنجليزي|New Scientist|https://www.newscientist.com/|العلوم العامة
+بريطانيا|أوروبا|إنجليزي|BBC Science|https://www.bbc.com/news/science_and_environment|العلوم والبيئة
+بريطانيا|أوروبا|إنجليزي|Oxford University|https://www.ox.ac.uk/news|العلوم والأبحاث
+بريطانيا|أوروبا|إنجليزي|Cambridge University|https://www.cam.ac.uk/research/news|العلوم والأبحاث
+بريطانيا|أوروبا|إنجليزي|SciDev.Net|https://www.scidev.net/|العلوم والتنمية
+ألمانيا|أوروبا|ألماني / إنجليزي|Max Planck Society|https://www.mpg.de/|العلوم والأبحاث
+ألمانيا|أوروبا|ألماني / إنجليزي|Fraunhofer|https://www.fraunhofer.de/|الابتكار والهندسة
+ألمانيا|أوروبا|ألماني / إنجليزي|Helmholtz|https://www.helmholtz.de/|العلوم والأبحاث
+ألمانيا|أوروبا|ألماني / إنجليزي|DLR|https://www.dlr.de/|الطاقة والفضاء
+فرنسا|أوروبا|فرنسي / إنجليزي|CNRS|https://www.cnrs.fr/|العلوم والأبحاث
+فرنسا|أوروبا|فرنسي / إنجليزي|CEA|https://www.cea.fr/|الطاقة والعلوم
+فرنسا|أوروبا|فرنسي / إنجليزي|INSERM|https://www.inserm.fr/|الأحياء والصحة
+سويسرا|أوروبا|إنجليزي / فرنسي|CERN|https://home.cern/|الفيزياء
+سويسرا|أوروبا|ألماني / إنجليزي|ETH Zurich|https://ethz.ch/|العلوم والابتكار
+سويسرا|أوروبا|فرنسي / إنجليزي|EPFL|https://www.epfl.ch/|العلوم والابتكار
+إيطاليا|أوروبا|إيطالي / إنجليزي|CNR|https://www.cnr.it/|العلوم والأبحاث
+إيطاليا|أوروبا|إيطالي / إنجليزي|ASI|https://www.asi.it/|الفلك والفضاء
+إسبانيا|أوروبا|إسباني / إنجليزي|CSIC|https://www.csic.es/|العلوم والأبحاث
+البرتغال|أوروبا|برتغالي|FCT|https://www.fct.pt/|العلوم والأبحاث
+هولندا|أوروبا|هولندي / إنجليزي|NWO|https://www.nwo.nl/|العلوم والأبحاث
+بلجيكا|أوروبا|هولندي / إنجليزي|KU Leuven|https://www.kuleuven.be/english/|العلوم والأبحاث
+النرويج|أوروبا|نرويجي / إنجليزي|Research Council of Norway|https://www.forskningsradet.no/|العلوم والأبحاث
+السويد|أوروبا|سويدي / إنجليزي|Karolinska Institutet|https://ki.se/|الأحياء والصحة
+فنلندا|أوروبا|فنلندي / إنجليزي|University of Helsinki|https://www.helsinki.fi/|العلوم والأبحاث
+الدنمارك|أوروبا|دنماركي / إنجليزي|University of Copenhagen|https://www.ku.dk/|العلوم والأبحاث
+أيرلندا|أوروبا|إنجليزي|Research Ireland|https://www.researchireland.ie/|العلوم والأبحاث
+النمسا|أوروبا|ألماني / إنجليزي|Austrian Academy of Sciences|https://www.oeaw.ac.at/|العلوم والأبحاث
+بولندا|أوروبا|بولندي / إنجليزي|Polish Academy of Sciences|https://pan.pl/|العلوم والأبحاث
+التشيك|أوروبا|تشيكي / إنجليزي|Czech Academy of Sciences|https://www.avcr.cz/|العلوم والأبحاث
+اليونان|أوروبا|يوناني / إنجليزي|National Observatory of Athens|https://www.noa.gr/|الفلك والبيئة
+تركيا|آسيا|تركي / إنجليزي|TÜBİTAK|https://www.tubitak.gov.tr/|العلوم والابتكار
+روسيا|أوروبا وآسيا|روسي|Russian Academy of Sciences|https://www.ras.ru/|العلوم والأبحاث
+أوكرانيا|أوروبا|أوكراني / إنجليزي|National Academy of Sciences of Ukraine|https://www.nas.gov.ua/|العلوم والأبحاث
+اليابان|آسيا|ياباني / إنجليزي|JAXA|https://global.jaxa.jp/|الفلك والفضاء
+اليابان|آسيا|ياباني / إنجليزي|RIKEN|https://www.riken.jp/en/|العلوم والأبحاث
+اليابان|آسيا|ياباني / إنجليزي|JST|https://www.jst.go.jp/EN/|العلوم والابتكار
+اليابان|آسيا|ياباني / إنجليزي|University of Tokyo|https://www.u-tokyo.ac.jp/en/|العلوم والأبحاث
+الصين|آسيا|صيني / إنجليزي|Chinese Academy of Sciences|https://english.cas.cn/|العلوم والأبحاث
+الصين|آسيا|صيني / إنجليزي|Tsinghua University|https://www.tsinghua.edu.cn/en/|العلوم والأبحاث
+الصين|آسيا|صيني / إنجليزي|Peking University|https://english.pku.edu.cn/|العلوم والأبحاث
+كوريا الجنوبية|آسيا|كوري / إنجليزي|KAIST|https://www.kaist.ac.kr/en/|العلوم والابتكار
+كوريا الجنوبية|آسيا|كوري / إنجليزي|Institute for Basic Science|https://www.ibs.re.kr/|العلوم والأبحاث
+الهند|آسيا|إنجليزي|ISRO|https://www.isro.gov.in/|الفلك والفضاء
+الهند|آسيا|إنجليزي|CSIR India|https://www.csir.res.in/|العلوم والأبحاث
+الهند|آسيا|إنجليزي|IISc|https://iisc.ac.in/|العلوم والأبحاث
+الهند|آسيا|هندي / إنجليزي|National Council of Educational Research and Training|https://ncert.nic.in/|التعليم والتربية
+باكستان|آسيا|إنجليزي|HEC Pakistan|https://www.hec.gov.pk/|التعليم والأبحاث
+بنغلاديش|آسيا|بنغالي / إنجليزي|BCSIR|https://bcsir.gov.bd/|العلوم والأبحاث
+سريلانكا|آسيا|متعدد|National Science Foundation Sri Lanka|https://www.nsf.gov.lk/|العلوم والأبحاث
+نيبال|آسيا|نيبالي / إنجليزي|NAST|https://nast.gov.np/|العلوم والأبحاث
+سنغافورة|آسيا|إنجليزي|A*STAR|https://www.a-star.edu.sg/|العلوم والابتكار
+سنغافورة|آسيا|إنجليزي|National University of Singapore|https://nus.edu.sg/|العلوم والأبحاث
+ماليزيا|آسيا|ملايو / إنجليزي|Academy of Sciences Malaysia|https://www.akademisains.gov.my/|العلوم والأبحاث
+ماليزيا|آسيا|ملايو / إنجليزي|MOSTI|https://www.mosti.gov.my/|العلوم والابتكار
+إندونيسيا|آسيا|إندونيسي|BRIN|https://www.brin.go.id/|العلوم والأبحاث
+تايلاند|آسيا|تايلاندي / إنجليزي|NSTDA|https://www.nstda.or.th/|العلوم والابتكار
+الفلبين|آسيا|إنجليزي|DOST|https://www.dost.gov.ph/|العلوم والابتكار
+فيتنام|آسيا|فيتنامي / إنجليزي|VAST|https://vast.gov.vn/|العلوم والأبحاث
+تايوان|آسيا|صيني / إنجليزي|Academia Sinica|https://www.sinica.edu.tw/|العلوم والأبحاث
+هونغ كونغ|آسيا|صيني / إنجليزي|HKUST|https://hkust.edu.hk/|العلوم والابتكار
+كازاخستان|آسيا|متعدد|Nazarbayev University|https://nu.edu.kz/|العلوم والأبحاث
+أوزبكستان|آسيا|أوزبكي / إنجليزي|Academy of Sciences Uzbekistan|https://academy.uz/|العلوم والأبحاث
+أستراليا|أوقيانوسيا|إنجليزي|CSIRO|https://www.csiro.au/|العلوم والابتكار
+أستراليا|أوقيانوسيا|إنجليزي|Australian Academy of Science|https://www.science.org.au/|العلوم والتعليم
+أستراليا|أوقيانوسيا|إنجليزي|Australian National University|https://www.anu.edu.au/|العلوم والأبحاث
+نيوزيلندا|أوقيانوسيا|إنجليزي|Royal Society Te Apārangi|https://www.royalsociety.org.nz/|العلوم والأبحاث
+نيوزيلندا|أوقيانوسيا|إنجليزي|Science Learning Hub|https://www.sciencelearn.org.nz/|التعليم والعلوم
+فيجي|أوقيانوسيا|إنجليزي|University of the South Pacific|https://www.usp.ac.fj/|التعليم والأبحاث
+البرازيل|أمريكا اللاتينية|برتغالي / إنجليزي|Agência FAPESP|https://agencia.fapesp.br/|العلوم والأبحاث
+البرازيل|أمريكا اللاتينية|برتغالي|CNPq|https://www.gov.br/cnpq/|العلوم والأبحاث
+البرازيل|أمريكا اللاتينية|برتغالي|Fiocruz|https://portal.fiocruz.br/|الأحياء والصحة
+الأرجنتين|أمريكا اللاتينية|إسباني|CONICET|https://www.conicet.gov.ar/|العلوم والأبحاث
+تشيلي|أمريكا اللاتينية|إسباني|ANID|https://anid.cl/|العلوم والأبحاث
+المكسيك|أمريكا اللاتينية|إسباني|UNAM|https://www.unam.mx/|العلوم والتعليم
+كولومبيا|أمريكا اللاتينية|إسباني|Minciencias|https://minciencias.gov.co/|العلوم والأبحاث
+بيرو|أمريكا اللاتينية|إسباني|CONCYTEC|https://www.gob.pe/concytec|العلوم والأبحاث
+أوروغواي|أمريكا اللاتينية|إسباني|ANII|https://www.anii.org.uy/|العلوم والابتكار
+الإكوادور|أمريكا اللاتينية|إسباني|Escuela Politécnica Nacional|https://www.epn.edu.ec/|العلوم والأبحاث
+كوستاريكا|أمريكا اللاتينية|إسباني|Universidad de Costa Rica|https://www.ucr.ac.cr/|العلوم والأبحاث
+جنوب أفريقيا|أفريقيا|إنجليزي|CSIR South Africa|https://www.csir.co.za/|العلوم والابتكار
+جنوب أفريقيا|أفريقيا|إنجليزي|NRF|https://www.nrf.ac.za/|العلوم والأبحاث
+جنوب أفريقيا|أفريقيا|إنجليزي|University of Cape Town|https://www.uct.ac.za/|العلوم والأبحاث
+كينيا|أفريقيا|إنجليزي|icipe|https://www.icipe.org/|الأحياء والبيئة
+كينيا|أفريقيا|إنجليزي|African Academy of Sciences|https://aasciences.africa/|العلوم والأبحاث
+إثيوبيا|أفريقيا|إنجليزي|Addis Ababa University|https://www.aau.edu.et/|العلوم والأبحاث
+نيجيريا|أفريقيا|إنجليزي|Nigerian Academy of Science|https://nas.org.ng/|العلوم والأبحاث
+غانا|أفريقيا|إنجليزي|University of Ghana|https://www.ug.edu.gh/|العلوم والأبحاث
+السنغال|أفريقيا|فرنسي|Université Cheikh Anta Diop|https://www.ucad.sn/|العلوم والأبحاث
+رواندا|أفريقيا|إنجليزي|University of Rwanda|https://ur.ac.rw/|العلوم والأبحاث
+أوغندا|أفريقيا|إنجليزي|Makerere University|https://www.mak.ac.ug/|العلوم والأبحاث
+تنزانيا|أفريقيا|إنجليزي|University of Dar es Salaam|https://www.udsm.ac.tz/|العلوم والأبحاث
+بوتسوانا|أفريقيا|إنجليزي|University of Botswana|https://www.ub.bw/|العلوم والأبحاث
+ناميبيا|أفريقيا|إنجليزي|University of Namibia|https://www.unam.edu.na/|العلوم والأبحاث
+زامبيا|أفريقيا|إنجليزي|University of Zambia|https://www.unza.zm/|العلوم والأبحاث
+موريشيوس|أفريقيا|إنجليزي / فرنسي|University of Mauritius|https://www.uom.ac.mu/|العلوم والأبحاث
+دولي|دولي|متعدد|UNESCO|https://www.unesco.org/|التعليم والعلوم
+دولي|دولي|متعدد|UNICEF|https://www.unicef.org/|التعليم والأسرة
+دولي|دولي|متعدد|OECD Education|https://www.oecd.org/en/topics/education.html|التعليم والأبحاث
+دولي|دولي|متعدد|UNEP|https://www.unep.org/|البيئة
+دولي|دولي|متعدد|WHO|https://www.who.int/|الصحة والعلوم
+دولي|دولي|إنجليزي|IEA|https://www.iea.org/|الطاقة
+دولي|دولي|إنجليزي|IRENA|https://www.irena.org/|الطاقة
+دولي|دولي|إنجليزي|ESA|https://www.esa.int/|الفلك والفضاء
+دولي|دولي|إنجليزي|ESO|https://www.eso.org/|الفلك والفضاء
+دولي|دولي|إنجليزي|International Science Council|https://council.science/|العلوم والأبحاث
+دولي|دولي|إنجليزي|IPCC|https://www.ipcc.ch/|المناخ والبيئة
+دولي|دولي|متعدد|World Bank Education|https://www.worldbank.org/en/topic/education|التعليم والأبحاث
+دولي|دولي|عربي / متعدد|الإيسيسكو|https://icesco.org/|التعليم والعلوم
+دولي|دولي|عربي|الألكسو|https://www.alecso.org/|التعليم والثقافة والعلوم
+دولي|دولي|إنجليزي|CABI|https://www.cabi.org/|الزراعة والبيئة
+دولي|دولي|متعدد|FAO|https://www.fao.org/|المياه والزراعة
+الإمارات|العالم العربي|عربي / إنجليزي|المكتب الإعلامي لحكومة أبوظبي — التعليم|https://www.mediaoffice.abudhabi/en/education/|التعليم والتربية
+دولي|دولي|متعدد|UNESCO-UNEVOC|https://connect.unevoc.unesco.org/|التعليم والتدريب المهني
+عُمان|العالم العربي|عربي / إنجليزي|جامعة صحار|https://www.su.edu.om/|التعليم والأبحاث
+عُمان|العالم العربي|عربي|جريدة عُمان|https://www.omandaily.om/|العلوم والتعليم

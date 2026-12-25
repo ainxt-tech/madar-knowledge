@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مَدار المعرفة، مرصد عالمي للعلوم والتعليم والابتكار والفرص.">
+<meta name="color-scheme" content="light"><title>مَدار المعرفة | عالم من المعرفة وأفق من الفرص</title>
+<link rel="stylesheet" href="./app.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="hero" id="top">
+  <div class="hero-shade"></div>
+  <div class="masthead shell">
+    <a href="#home" class="brand" aria-label="مَدار المعرفة، الرئيسية"><span class="brand-mark" aria-hidden="true"><span>◈</span></span><span><b>مَدار المعرفة</b><small dir="ltr">MADAR AL-MA'RIFA</small></span></a>
+    <div class="top-actions"><button type="button" id="favoriteBtn" class="top-btn"><span class="small-icon" aria-hidden="true">☆</span> المفضلة <span id="favCount">0</span></button><button type="button" class="icon-btn" id="focusSearch" aria-label="بحث"><span class="search-icon" aria-hidden="true"></span></button></div>
+  </div>
+  <div class="hero-content">
+    <h1>مَدار المعرفة</h1>
+    <p class="hero-subtitle">مرصد عالمي للعلوم والتعليم والابتكار والفرص</p>
+    <p class="hero-copy">عالم من المعرفة، وأفق من الفرص. اكتشف أحدث المستجدات والموارد والتجارب العلمية في مكان واحد.</p>
+    <form id="heroSearch" class="searchbar" role="search"><label class="sr-only" for="globalSearch">ابحث في مدار المعرفة</label><input id="globalSearch" name="q" type="search" maxlength="120" placeholder="ابحث عن خبر، تجربة، أداة أو فرصة…" autocomplete="off"><button type="submit" aria-label="ابحث"><span class="search-icon" aria-hidden="true"></span></button></form>
+  </div>
+</header>
+<nav class="nav" aria-label="التنقل الرئيسي"><div class="shell nav-inner" id="nav">
+  <a href="#home" data-route="home" class="current">⌂ الرئيسية</a><a href="#radar" data-route="radar">◉ المرصد العالمي</a><a href="#lab" data-route="lab">⌬ المختبر العالمي</a><a href="#research" data-route="research">◈ الأبحاث</a><a href="#innovation" data-route="innovation">✦ الابتكار</a><a href="#opportunity" data-route="opportunity">▣ الفرص والفعاليات</a><a href="#oman" data-route="oman">عُمان</a><a href="#visual" data-route="visual">▤ المكتبة المرئية</a>
+</div></nav>
+<main id="main" class="shell">
+  <div id="homeView">
+    <section class="role-section" aria-label="استكشف حسب اهتماماتك">
+      <div class="role-heading"><b>استكشف</b><span>حسب اهتماماتك</span></div>
+      <a class="role role-teacher" href="#teacher"><span class="role-icon" aria-hidden="true">▤</span><span><b>المعلم</b><small>أفكار وموارد للتدريس</small></span></a>
+      <a class="role role-student" href="#student"><span class="role-icon" aria-hidden="true">🎓</span><span><b>الطالب</b><small>تعلّم واستكشف وابتكر</small></span></a>
+      <a class="role role-educator" href="#educator"><span class="role-icon" aria-hidden="true">◈</span><span><b>التربوي</b><small>أبحاث واتجاهات وسياسات</small></span></a>
+      <a class="role role-parent" href="#family"><span class="role-icon" aria-hidden="true">♧</span><span><b>ولي الأمر</b><small>دعم تعلم الأبناء ومواهبهم</small></span></a>
+    </section>
+    <section class="news-layout" aria-label="أبرز المستجدات">
+      <article class="feature" id="feature" aria-live="polite"></article>
+      <aside class="headlines"><header><h2>أحدث العناوين</h2><span class="live-icon" aria-hidden="true"></span></header><div id="headlines"></div><a href="#radar" class="subtle-btn">عرض المزيد</a><div class="feed-meta" id="feedStatus" role="status">جارٍ التحقق من التحديثات…</div></aside>
+    </section>
+    <section class="worlds"><div class="section-head"><div><h2>عوالم المعرفة</h2><p>بوابات متخصصة تجمع لك أفضل ما في العلوم والتعليم والابتكار</p></div><a href="#sources" class="text-link">المصادر العالمية</a></div>
+      <div class="world-grid" id="worlds"></div>
+    </section>
+    <section class="home-panels">
+      <article class="explore-panel"><div class="panel-copy"><span class="panel-kicker">ما الذي تريد تعلمه اليوم؟</span><h2>مستكشف المعرفة</h2><p>ابحث عن المورد والتجربة والأداة المناسبة لاهتماماتك، بدل البحث عن اسم موقع.</p><a href="#explore" class="white-btn">ابدأ الاستكشاف</a></div><div class="panel-photo sprite explorer" aria-hidden="true"></div></article>
+      <article class="weekly-panel"><div class="panel-copy"><span class="panel-kicker">مختارات من الرصد</span><h2>حصاد المعرفة</h2><ul><li>اكتشافات علمية مهمة</li><li>اتجاهات التعليم والأبحاث</li><li>مصادر المسابقات والفرص</li></ul><a href="#digest" class="subtle-btn">اطلع على الحصاد</a></div><div class="panel-photo sprite calendar" aria-hidden="true"></div></article>
+    </section>
+    <section class="source-strip" aria-label="تغطية المعرفة"><div><b id="sourceNumber">—</b><span>مصدرًا معرفيًا مرشحًا</span></div><div><b id="countryNumber">—</b><span>دولة ومنطقة</span></div><div><b id="resourceNumber">—</b><span>موردًا تعليميًا مرشحًا</span></div><a href="#sources" class="primary-btn">استكشف دليل المصادر</a></section>
+  </div>
+  <section id="catalogView" hidden>
+    <div class="breadcrumbs"><a href="#home">الرئيسية</a><span> / </span><b id="crumb"></b></div>
+    <div class="page-header"><div><div class="page-context" id="pageContext"></div><h2 id="pageTitle"></h2><p id="pageDescription"></p></div><button type="button" class="subtle-btn" id="refreshNews" hidden>تحقق من التحديثات</button></div>
+    <div id="specialPanel"></div>
+    <div id="filters" class="filters" aria-label="تصفية المحتوى">
+      <label class="filter-search"><span>ابحث</span><input id="filterText" type="search" maxlength="120" placeholder="ابحث بالعنوان أو الموضوع…"></label>
+      <label><span>التخصص</span><select id="filterTopic"></select></label>
+      <label><span>المنطقة</span><select id="filterRegion"></select></label><label><span>الدولة</span><select id="filterCountry"></select></label>
+      <label><span>اللغة</span><select id="filterLanguage"></select></label>
+      <label><span>الوصول</span><select id="filterAccess"></select></label>
+      <button id="resetFilters" type="button" class="reset">مسح الفلاتر</button>
+    </div>
+    <div class="result-header"><span id="resultCount" aria-live="polite"></span><label class="sort"><span>الترتيب</span><select id="sort"><option value="default">الافتراضي</option><option value="alpha">الاسم</option><option value="date">الأحدث</option></select></label></div>
+    <div class="catalog-grid" id="results"></div>
+    <div class="empty" id="empty" hidden><h3>لا توجد نتائج مطابقة</h3><p>حاول تغيير كلمة البحث أو مسح الفلاتر.</p><button id="emptyReset" class="primary-btn" type="button">إعادة ضبط البحث</button></div>
+    <button class="load-more" type="button" id="more" hidden>عرض المزيد</button>
+  </section>
+</main>
+<footer><div class="shell footer-inner"><div class="footer-brand"><b>مَدار المعرفة</b><small>مرصد معرفي عالمي للعلوم والتعليم والابتكار</small></div><div class="footer-links"><a href="#sources">المصادر</a><a href="#about">عن المنصة</a><a href="#privacy">الخصوصية والأمان</a></div><div class="credit">صمم الموقع: مسعود العبدلي — تابعنا على <a href="https://www.instagram.com/ai.nxt/" target="_blank" rel="noopener noreferrer">ai.nxt</a></div></div></footer>
+<dialog id="detailDialog" aria-labelledby="detailTitle"><div class="dialog-head"><span>مَدار المعرفة</span><button id="closeDialog" class="close" aria-label="إغلاق التفاصيل" type="button">×</button></div><div id="detailBody"></div></dialog>
+<noscript><div class="noscript">يرجى تفعيل JavaScript لعرض الرصد والأدلة والتصفح.</div></noscript>
+</body>
+</html>

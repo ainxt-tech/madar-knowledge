@@ -261,3 +261,25 @@ body.dialog-fallback-open:before{content:"";position:fixed;inset:0;background:#0
 @media(max-width:760px){.source-card .source-art.card-thumb{height:auto;aspect-ratio:16/9}.source-card .source-title{font-size:18px}.source-art-label{font-size:11px}.source-domain-row{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.source-art:hover .news-picture{transform:none}}
 @media(hover:none){.source-art:hover .news-picture{transform:none}}
+
+/* Every learning/news/source card has a contextual photo or a non-repeated identity graphic. */
+.universal-art.card-thumb{height:188px}
+.learning-card .learning-art.card-thumb.universal-art,.discovery-card .discovery-art.card-thumb.universal-art{height:188px}
+.universal-art.news-graphic{min-height:150px;align-items:center}
+.universal-art .art-identity{font-size:16px;font-weight:700;line-height:1.5;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;overflow-wrap:anywhere;color:#fff;unicode-bidi:plaintext}
+.universal-art .art-topic{font-size:11px;opacity:.88}
+.universal-art .art-copy{gap:6px}
+.universal-art.learning-art:after{pointer-events:none}
+.universal-art.learning-art.news-graphic:after{content:none}
+.universal-art .art-caption{z-index:2}
+.news-excerpt-block{margin-bottom:10px}
+.news-excerpt-block .news-excerpt{margin:3px 0 0;line-height:1.65;text-align:start;overflow-wrap:anywhere}
+.excerpt-label{display:block;color:#35665a;font-size:11px;font-weight:700}
+.source-graphic-identity{position:absolute;z-index:1;inset:50px 16px 44px;color:white;font-size:18px;font-weight:700;line-height:1.55;display:grid;align-content:center;overflow-wrap:anywhere;overflow:hidden;unicode-bidi:plaintext}
+.home-world-photo{background:#dcebe5}
+.home-world-photo .news-picture{width:100%;height:100%;object-fit:cover}
+.home-explorer-photo{background:#d9e9e0 url('./assets/oman-learning/self-learning.webp') center/cover no-repeat}
+.home-digest-photo{background:#e4eee5 url('./assets/subject/journal.webp') center/cover no-repeat}
+.headline .art-identity{display:none}
+@media(max-width:1050px){.universal-art.card-thumb,.learning-card .learning-art.card-thumb.universal-art,.discovery-card .discovery-art.card-thumb.universal-art{height:170px}}
+@media(max-width:760px){.universal-art.card-thumb,.learning-card .learning-art.card-thumb.universal-art,.discovery-card .discovery-art.card-thumb.universal-art{height:auto;aspect-ratio:16/9}.universal-art .art-identity{font-size:15px}.source-graphic-identity{font-size:16px}}

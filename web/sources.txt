@@ -233,3 +233,27 @@
 بريطانيا|أوروبا|إنجليزي|Institute of Physics|https://www.iop.org/|الفيزياء
 دولي|دولي|إنجليزي|World Robot Olympiad|https://wro-association.org/|المسابقات والابتكار
 دولي|أوروبا|إنجليزي|European Science Education Research Association|https://www.esera.org/|التربية
+
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Science Advances|https://www.science.org/journal/sciadv|الأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Journal of STEM Education|https://www.jstem.org/|التربية
+دولي|دولي|إنجليزي|PLOS Computational Biology|https://journals.plos.org/ploscompbiol/|الأحياء
+سويسرا|أوروبا|إنجليزي|Frontiers in Education|https://www.frontiersin.org/journals/education|التربية
+دولي|دولي|إنجليزي|PLOS ONE|https://journals.plos.org/plosone/|الأبحاث
+دولي|دولي|إنجليزي|PLOS Digital Health|https://journals.plos.org/digitalhealth/|الصحة والعلوم
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Ars Technica Science|https://arstechnica.com/science/|العلوم العامة
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Knowable Magazine|https://knowablemagazine.org/|العلوم العامة
+الهند|آسيا|إنجليزي|IndiaBioscience|https://indiabioscience.org/|الأحياء
+المكسيك|أمريكا اللاتينية|إسباني|Ciencia UNAM|https://ciencia.unam.mx/|العلوم العامة
+البرازيل|أمريكا اللاتينية|برتغالي|Jornal da USP|https://jornal.usp.br/|الأبحاث
+البرازيل|أمريكا اللاتينية|برتغالي|ComCiência|https://www.comciencia.br/|العلوم العامة
+دولي|دولي|إنجليزي|The Learning Scientists|https://www.learningscientists.org/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|THE Journal|https://thejournal.com/|التربية
+كندا|أمريكا الشمالية|إنجليزي|Teach Magazine|https://teachmag.com/|التربية
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|EdTech Magazine|https://edtechmagazine.com/k12/|التربية
+أستراليا|أوقيانوسيا|إنجليزي|The Conversation AU Education|https://theconversation.com/au/education|التربية
+أفريقيا|أفريقيا|إنجليزي|The Conversation Africa Science|https://theconversation.com/africa/technology|العلوم والتقنية
+إيطاليا|أوروبا|إنجليزي|TWAS|https://twas.org/|الأبحاث
+الولايات المتحدة|أمريكا الشمالية|إنجليزي|Anthropocene Magazine|https://www.anthropocenemagazine.org/|البيئة والأرض
+كندا|أمريكا الشمالية|إنجليزي|IDRC|https://idrc-crdi.ca/en/|الأبحاث
+البرازيل|أمريكا اللاتينية|إسباني|SciELO noticias|https://blog.scielo.org/es/|الأبحاث
+عُمان|العالم العربي|إنجليزي|جامعة السلطان قابوس — مجلة العلوم|https://squjs.squ.edu.om/squjs/|الأبحاث

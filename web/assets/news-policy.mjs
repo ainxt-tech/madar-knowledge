@@ -47,6 +47,8 @@ const allowLatin=rx(join([
  // Turkish, Malay, Somali and Russian/Ukrainian
  'bilim\\p{L}*|arastirma\\p{L}*|teknoloj\\p{L}*|muhendis\\p{L}*|matematik\\p{L}*|fizik\\p{L}*|kimya\\p{L}*|biyoloji\\p{L}*|yapay zeka|egitim\\p{L}*|ogrenci\\p{L}*|ogretmen\\p{L}*|universite\\p{L}*|sains|penyelidikan|teknologi|inovasi|kejuruteraan|matematik|pembelajaran|pendidikan|pelajar|sekolah|universiti|kecerdasan buatan|deeqda waxbarasho|waxbarasho|arday\\p{L}*|jaamacad\\p{L}*|saynis\\p{L}*|cilmibaaris\\p{L}*|teknooloj\\p{L}*|macallin\\p{L}*|baaris\\p{L}*|nauka|наук\\p{L}*|науч\\p{L}*|уч[её]н\\p{L}*|исследова\\p{L}*|эксперимент\\p{L}*|лаборатор\\p{L}*|технолог\\p{L}*|инновац\\p{L}*|математ\\p{L}*|физик\\p{L}*|квант\\p{L}*|хими\\p{L}*|биолог\\p{L}*|генет\\p{L}*|геном\\p{L}*|клетк\\p{L}*|молекул\\p{L}*|космос\\p{L}*|астроном\\p{L}*|робот\\p{L}*|искусственный интеллект|образован\\p{L}*|учител\\p{L}*|школ\\p{L}*|студент\\p{L}*|университет\\p{L}*|науков\\p{L}*|дослідж\\p{L}*|освіт\\p{L}*|вчител\\p{L}*|штучний інтелект'
 ]));
+// Specialized scientific vocabulary from scholarly titles (not a source-name shortcut).
+const allowScholarly=/\b(?:geochemical|seismic data|photocataly\p{L}*|graphene|nanotubes?|nanofibers?|nanoparticles?|nanocomposites?|nanohybrids?|spectroscop\p{L}*|peptide\p{L}*|amino acids?|photothermal|photodegradation|pharmaceuticals?|semiconductor\p{L}*|isotope\p{L}*|crystallograph\p{L}*|statistical inference|exponential distribution)\b/iu;
 const allowArabic=ar([
  'علوم','علمي\\p{L}*','علماء\\p{L}*','عالمات','باحث\\p{L}*','ابحاث\\p{L}*','بحوث\\p{L}*','بحث علمي','بحثي\\p{L}*','دراسه علميه','تجار\\p{L}* علمي\\p{L}*','تجربه علميه','تجارب علميه','مختبر\\p{L}*','معمل\\p{L}*','ابتكار\\p{L}*','مبتكر\\p{L}*','اختراع\\p{L}*','هندس\\p{L}*','رياضيات','فيزياء\\p{L}*','كيمياء\\p{L}*','احياء','بيولوج\\p{L}*','جزيئ\\p{L}*','كمومي\\p{L}*','ذرات','ذري\\p{L}*','جين\\p{L}*','وراث\\p{L}*','بروتين\\p{L}*','خلايا','خليه','بكتيريا\\p{L}*','فيروس\\p{L}*','لقاح\\p{L}*','دماغ\\p{L}*','احافير\\p{L}*','حفر\\p{L}* علمي\\p{L}*','تنوع حيوي','نظام بيئي','تغير المناخ','تغير مناخي','احتباس حراري','طاقه متجدد\\p{L}*','طاقه شمسي\\p{L}*','الواح شمسي\\p{L}*','جيولوج\\p{L}*','زلازل','زلزال\\p{L}*','بركان\\p{L}*','براكين','فلك\\p{L}*','فضاء\\p{L}*','مجره','مجرات','كوكب\\p{L}*','كواكب\\p{L}*','عطارد','استكشاف الفضاء','المريخ','زحل','تلسكوب\\p{L}*','مذنب\\p{L}*','كويكب\\p{L}*','اقمار صناعي\\p{L}*','قمر صناعي','ناسا','روبوت\\p{L}*','ذكاء اصطناعي','تعلم الاله','تعلم عميق','برمج\\p{L}*','خوارزمي\\p{L}*','تقني\\p{L}*','تكنولوج\\p{L}*','رقمي\\p{L}*','امن سيبراني','حاسوب\\p{L}*','تعليم\\p{L}*','تربو\\p{L}*','تربيه','معلم\\p{L}*','مدرس\\p{L}*','طلاب\\p{L}*','طالب\\p{L}*','طلبه','جامعه','جامعات','جامعي\\p{L}*','اكاديمي\\p{L}*','مناهج\\p{L}*','منهج دراسي','فصل دراسي','تعلم\\p{L}*','تدريس\\p{L}*','منح دراسي\\p{L}*','اولمبياد\\p{L}*','اولمبياد ابتكار','مسابق\\p{L}* علمي\\p{L}*','مؤتمر علمي','مؤتمر تربوي','مشاريع علمي\\p{L}*','معرض علمي'
 ]);
@@ -56,13 +58,13 @@ const excluded=text=>denyLatin.test(text)||denyArabic.test(text)||denyAsian.test
 export function reviewNews(item,{context='',sections=[]}={}){
  if(!item||typeof item.title!=='string'||item.title.trim().length<4)return {ok:false,reason:'invalid'};
  if(PAUSED_FEED_IDS.some(id=>String(item.id??'').startsWith('feed-'+id+'-'))||String(item.source??'').trim()==='BBC عربي')return {ok:false,reason:'paused-general-feed'};
- const title=normalizeNewsText(item.title),description=normalizeNewsText(context);
+ const title=normalizeNewsText(item.title),description=normalizeNewsText([context,item.excerpt].filter(x=>typeof x==='string').join(' '));
  if(!title)return {ok:false,reason:'invalid'};
  if(sections.some(x=>blockedSection.test(normalizeNewsText(x))))return {ok:false,reason:'excluded-section'};
  if(excluded(title)||description&&excluded(description))return {ok:false,reason:'excluded-topic'};
  try{const u=new URL(item.url);if(u.protocol!=='https:')return {ok:false,reason:'invalid'};const parts=u.pathname.split('/').filter(Boolean).map(p=>{try{return normalizeNewsText(decodeURIComponent(p))}catch{return normalizeNewsText(p)}});if(parts.some(p=>blockedSection.test(p))||parts.some(p=>excluded(p)))return {ok:false,reason:'excluded-section'}}catch{return {ok:false,reason:'invalid'}}
  // Require positive topic evidence in the actual headline; generic source labels or summaries are not sufficient.
- if(!(allowLatin.test(title)||allowArabic.test(title)||allowAsian.test(title)))return {ok:false,reason:'no-education-science-evidence'};
+ if(!(allowLatin.test(title)||allowScholarly.test(title)||allowArabic.test(title)||allowAsian.test(title)))return {ok:false,reason:'no-education-science-evidence'};
  return {ok:true,reason:'accepted'};
 }
 export const isRelevantNews=(item,options)=>reviewNews(item,options).ok;

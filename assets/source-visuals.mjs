@@ -29,24 +29,24 @@ export const SOURCE_MODES=Object.freeze({
 // Curated assignments by registered hostname, independent of row order and source ID.
 const SOURCES_BY_MODE=Object.freeze({
   omanEducation: ["moe.gov.om"],
-  omanResearch: ["moheri.gov.om"],
+  omanResearch: ["moheri.gov.om","squjs.squ.edu.om"],
   omanCampus: ["squ.edu.om","su.edu.om"],
   omanInnovation: ["utas.edu.om"],
   omanNews: ["omannews.gov.om","omandaily.om"],
   omanEnvironment: ["ea.gov.om"],
   museum: ["nm.gov.om","si.edu"],
-  campus: ["kaust.edu.sa","ku.ac.ae","qu.edu.qa","ku.edu.kw","uob.edu.bh","just.edu.jo","um6p.ma","aub.edu.lb","birzeit.edu","uofk.edu","su.edu.ye","uot.edu.ly","una.mr","snu.edu.so","univ.edu.dj","news.mit.edu","news.stanford.edu","news.harvard.edu","mcgill.ca","ox.ac.uk","cam.ac.uk","ethz.ch","epfl.ch","kuleuven.be","helsinki.fi","ku.dk","u-tokyo.ac.jp","tsinghua.edu.cn","english.pku.edu.cn","kaist.ac.kr","iisc.ac.in","nus.edu.sg","hkust.edu.hk","nu.edu.kz","anu.edu.au","usp.ac.fj","unam.mx","epn.edu.ec","ucr.ac.cr","uct.ac.za","aau.edu.et","ug.edu.gh","ucad.sn","ur.ac.rw","mak.ac.ug","udsm.ac.tz","ub.bw","unam.edu.na","unza.zm","uom.ac.mu","caltech.edu","news.berkeley.edu","news.umich.edu","source.washu.edu","news.uci.edu","news.ubc.ca","kyoto-u.ac.jp","cienciauanl.uanl.mx"],
+  campus: ["kaust.edu.sa","ku.ac.ae","qu.edu.qa","ku.edu.kw","uob.edu.bh","just.edu.jo","um6p.ma","aub.edu.lb","birzeit.edu","uofk.edu","su.edu.ye","uot.edu.ly","una.mr","snu.edu.so","univ.edu.dj","news.mit.edu","news.stanford.edu","news.harvard.edu","mcgill.ca","ox.ac.uk","cam.ac.uk","ethz.ch","epfl.ch","kuleuven.be","helsinki.fi","ku.dk","u-tokyo.ac.jp","tsinghua.edu.cn","english.pku.edu.cn","kaist.ac.kr","iisc.ac.in","nus.edu.sg","hkust.edu.hk","nu.edu.kz","anu.edu.au","usp.ac.fj","unam.mx","epn.edu.ec","ucr.ac.cr","uct.ac.za","aau.edu.et","ug.edu.gh","ucad.sn","ur.ac.rw","mak.ac.ug","udsm.ac.tz","ub.bw","unam.edu.na","unza.zm","uom.ac.mu","caltech.edu","news.berkeley.edu","news.umich.edu","source.washu.edu","news.uci.edu","news.ubc.ca","kyoto-u.ac.jp","cienciauanl.uanl.mx","ciencia.unam.mx","jornal.usp.br"],
   education: ["moe.gov.sa","moe.gov.ae","qf.org.qa","ekb.eg","ncert.nic.in","hec.gov.pk","science.org.au","sciencelearn.org.nz","unesco.org","unicef.org","oecd.org","worldbank.org","icesco.org","alecso.org","connect.unevoc.unesco.org","oeglobal.org","theeducationhub.org.nz","esera.org"],
-  research: ["kacst.gov.sa","kfas.org","asrt.sci.eg","rss.jo","mes.tn","mesrs.dz","mohesr.gov.iq","nsf.gov","nrc.canada.ca","royalsociety.org","mpg.de","helmholtz.de","cnrs.fr","cnr.it","csic.es","fct.pt","nwo.nl","forskningsradet.no","researchireland.ie","oeaw.ac.at","pan.pl","avcr.cz","tubitak.gov.tr","ras.ru","nas.gov.ua","riken.jp","jst.go.jp","english.cas.cn","ibs.re.kr","csir.res.in","bcsir.gov.bd","nsf.gov.lk","nast.gov.np","akademisains.gov.my","mosti.gov.my","brin.go.id","nstda.or.th","dost.gov.ph","vast.gov.vn","sinica.edu.tw","academy.uz","csiro.au","royalsociety.org.nz","gov.br","conicet.gov.ar","anid.cl","minciencias.gov.co","gob.pe","anii.org.uy","csir.co.za","nrf.ac.za","aasciences.africa","nas.org.ng","council.science","researchictafrica.net"],
-  scienceMedia: ["sciencedaily.com","science.org","eurekalert.org","nature.com","newscientist.com","bbc.com","scidev.net","agencia.fapesp.br","phys.org","sciencenews.org","sciencealert.com","livescience.com","futurity.org","sciencemediacentre.co.nz","forskning.se","sciencemediacentre.org","scienceinpoland.pl","asianscientist.com","australiangeographic.com.au","blog.scielo.org","agenciacyta.org.ar","cienciasdelsur.com","cienciaenchile.cl","scinexx.de","scienzainrete.it"],
-  educationMedia: ["mediaoffice.abudhabi","snexplores.org","hechingerreport.org","the74million.org","edsurge.com","educationnext.org","gettingsmart.com","teachthought.com","teachertoolkit.co.uk","teachwire.net","edtechreview.in","techlearning.com","news.un.org","educaciontrespuntocero.com"],
+  research: ["kacst.gov.sa","kfas.org","asrt.sci.eg","rss.jo","mes.tn","mesrs.dz","mohesr.gov.iq","nsf.gov","nrc.canada.ca","royalsociety.org","mpg.de","helmholtz.de","cnrs.fr","cnr.it","csic.es","fct.pt","nwo.nl","forskningsradet.no","researchireland.ie","oeaw.ac.at","pan.pl","avcr.cz","tubitak.gov.tr","ras.ru","nas.gov.ua","riken.jp","jst.go.jp","english.cas.cn","ibs.re.kr","csir.res.in","bcsir.gov.bd","nsf.gov.lk","nast.gov.np","akademisains.gov.my","mosti.gov.my","brin.go.id","nstda.or.th","dost.gov.ph","vast.gov.vn","sinica.edu.tw","academy.uz","csiro.au","royalsociety.org.nz","gov.br","conicet.gov.ar","anid.cl","minciencias.gov.co","gob.pe","anii.org.uy","csir.co.za","nrf.ac.za","aasciences.africa","nas.org.ng","council.science","researchictafrica.net","jstem.org","frontiersin.org","comciencia.br","twas.org","idrc-crdi.ca"],
+  scienceMedia: ["sciencedaily.com","science.org","eurekalert.org","nature.com","newscientist.com","bbc.com","scidev.net","agencia.fapesp.br","phys.org","sciencenews.org","sciencealert.com","livescience.com","futurity.org","sciencemediacentre.co.nz","forskning.se","sciencemediacentre.org","scienceinpoland.pl","asianscientist.com","australiangeographic.com.au","blog.scielo.org","agenciacyta.org.ar","cienciasdelsur.com","cienciaenchile.cl","scinexx.de","scienzainrete.it","arstechnica.com","knowablemagazine.org","theconversation.com"],
+  educationMedia: ["mediaoffice.abudhabi","snexplores.org","hechingerreport.org","the74million.org","edsurge.com","educationnext.org","gettingsmart.com","teachthought.com","teachertoolkit.co.uk","teachwire.net","edtechreview.in","techlearning.com","news.un.org","educaciontrespuntocero.com","learningscientists.org","thejournal.com","teachmag.com","edtechmagazine.com"],
   orbit: ["mbrsc.ae","science.nasa.gov","jpl.nasa.gov","asc-csa.gc.ca","dlr.de","asi.it","global.jaxa.jp","isro.gov.in","esa.int","space.com"],
   astronomy: ["noa.gr","eso.org","astronomy.com","universetoday.com","media.inaf.it"],
   physics: ["aps.org","home.cern","physicsworld.com","iop.org"],
   math: ["ams.org","siam.org","quantamagazine.org","mathscareers.org.uk"],
   earth: ["noaa.gov","usgs.gov","ipcc.ch","eos.org","sanbi.org","dialogue.earth","carbonbrief.org"],
-  environment: ["icipe.org","unep.org","cabi.org","fao.org","news.mongabay.com","india.mongabay.com"],
-  health: ["inserm.fr","ki.se","portal.fiocruz.br","who.int","journals.plos.org","elifesciences.org"],
+  environment: ["icipe.org","unep.org","cabi.org","fao.org","news.mongabay.com","india.mongabay.com","anthropocenemagazine.org"],
+  health: ["inserm.fr","ki.se","portal.fiocruz.br","who.int","journals.plos.org","elifesciences.org","indiabioscience.org"],
   energy: ["cea.fr","iea.org","irena.org","renewableenergyworld.com"],
   engineering: ["fraunhofer.de","a-star.edu.sg","spectrum.ieee.org","roboticsandautomationnews.com","technologyreview.com"],
   competition: ["mawhiba.org","societyforscience.org","wro-association.org"],
@@ -77,7 +77,7 @@ function fallbackMode(item){
 export function getSourceProfile(item){
  if(item?.kind!=='source')return null;
  const domain=sourceDomain(item.url),curated=MODES_BY_HOST.has(domain);
- const category=MODES_BY_HOST.get(domain)||fallbackMode(item),profile=SOURCE_MODES[category];
+ const category=item.title==='The Conversation AU Education'?'educationMedia':item.title==='Frontiers in Education'||item.title==='Journal of STEM Education'?'education':MODES_BY_HOST.get(domain)||fallbackMode(item),profile=SOURCE_MODES[category];
  return {domain,category,curated,label:profile.label,images:profile.images};
 }
 const hash=s=>Array.from(s||'').reduce((n,c)=>(Math.imul(n,31)+c.codePointAt(0))>>>0,0);

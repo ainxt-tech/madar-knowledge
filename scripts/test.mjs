@@ -153,6 +153,35 @@ assert.equal(getSourceProfile({kind:'news'}),null);
 assert.equal(sourceDomain('javascript:alert(1)'),'');assert.equal(sourceDomain('https://user@example.com/'),'');
 assert.equal(getSourceProfile({kind:'source',title:'New University',url:'https://example.edu/',topic:'العلوم'}).category,'campus');
 assert(new Set(sourceVisuals.slice(0,24).map(v=>v.image)).size>=15);
-assert(js.includes('renderSourceCard')&&js.includes('selectSourceVisuals(visible)')&&js.includes("image.loading='lazy'"));
+assert(js.includes('renderSourceCard')&&js.includes('selectCardsVisuals(visible)')&&js.includes("image.loading='lazy'"));
 assert(css.includes('.source-card .source-art.card-thumb'));assert(html.includes("img-src 'self'"));
 console.log('PASS: '+sources.length+' source identities, curated categories, diverse local photographs, safe links and responsive source cards.');
+
+// Section-wide allocation, cultural replacements, and bounded source descriptions.
+const {selectCardsVisuals,ALL_VISUAL_PATHS,GENERIC_PROFILE_COUNT,STUDENT_REPLACEMENTS}=await import('../web/assets/catalog-visuals.mjs');
+assert.equal(GENERIC_PROFILE_COUNT,58);
+for(const p of ALL_VISUAL_PATHS)assert((await stat('web/assets/'+p+'.webp')).size>1000,p);
+const families=[...registry.catalog.filter(i=>i.kind==='family'),...registry.catalog.filter(i=>i.kind==='study')];
+assert.equal(families.length,19);assert(selectCardsVisuals(families).every(v=>v.path));
+for(const k of ['study','family','teacher','research','opportunity','visual','lab','innovation','source']){
+ const items=registry.catalog.filter(i=>i.kind===k),plans=selectCardsVisuals(items),photos=plans.map(v=>v.path).filter(Boolean);
+ assert.equal(new Set(photos).size,photos.length,k);assert(plans.every(v=>v.identity),k);
+ for(const photo of photos){assert(!Object.hasOwn(STUDENT_REPLACEMENTS,photo),photo);assert((await stat('web/assets/'+photo+'.webp')).size>1000,photo)}
+ if(['teacher','opportunity','visual','innovation','research'].includes(k))assert.equal(photos.length,items.length,k);
+ console.log('Visual review:',k,items.length,'cards,',photos.length,'distinct photographs');
+}
+const {makeExcerpt,feedRestricted}=await import('./news-excerpt.mjs');
+assert.equal(makeExcerpt('Science discovery','Science discovery'),'');
+assert.equal(makeExcerpt('<script>alert(1)</script>'),'');
+const sample='Researchers measured how light affects photosynthesis in leaves using calibrated sensors and compared the readings across multiple experimental groups with three separate controls in the laboratory.';
+const excerpt=makeExcerpt(sample);
+assert(excerpt.endsWith('…'));assert(excerpt.split(/\s+/).length<=22);assert([...excerpt].length<=206);
+assert(!makeExcerpt('<p>'+sample+'</p> https://example.org/').includes('<'));
+const sourceRss='<rss><channel><item><title>Photosynthesis research using sensors</title><link>https://science.example/article</link><pubDate>'+iso+'</pubDate><description>'+sample+'</description></item></channel></rss>';
+assert.equal(parseFeed(sourceRss,f)[0].excerpt,excerpt);
+assert(feedRestricted('<rss>For personal use only</rss>'));assert.equal(parseFeed(sourceRss.replace('<channel>','<channel><copyright>For personal use only</copyright>'),f).length,0);
+const {VERIFIED_FEEDS}=await import('./verified-feeds-v8.mjs');
+assert.equal(VERIFIED_FEEDS.length,26);
+assert(VERIFIED_FEEDS.every(v=>FEEDS.some(x=>x.id===v.id)&&sources.some(s=>s.id===v.id)&&articleURL(v.url,v)));
+assert(!isRelevantNews({title:'Artificial intelligence study',excerpt:'An armed military attack and combat operations.',url:'https://science.example/a'}));
+console.log('PASS: section-wide images, Omani illustrations, unique assignment, verified source endpoints and short original-language excerpts.');

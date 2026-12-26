@@ -1,7 +1,10 @@
 import {mkdir,cp,readFile,writeFile,rm} from 'node:fs/promises';
+import {filterNews,NEWS_POLICY_VERSION} from '../web/assets/news-policy.mjs';
 import {registry} from './registry.mjs';
 const json=JSON.parse(await readFile('data/news.json','utf8'));
 if(!Array.isArray(json.items)||!Array.isArray(json.meta?.sources))throw Error('Invalid news snapshot');
+const reviewed=filterNews(json.items); json.items=reviewed.items; json.meta.editorialPolicy=NEWS_POLICY_VERSION;
+console.log('Publication filter omitted',reviewed.removed,'ineligible headlines');
 await rm('_site',{recursive:true,force:true});
 await mkdir('_site/data',{recursive:true});
 for(const name of ['index.html','app.js','app.css','assets'])await cp('web/'+name,'_site/'+name,{recursive:true});

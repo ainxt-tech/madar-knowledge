@@ -60,3 +60,48 @@ assert(js.includes('new AbortController()'));assert(!js.includes('signal:AbortSi
 assert(css.includes('@media(max-width:1050px)'));assert(css.includes('@media(max-width:600px)'));assert(css.includes('safe-area-inset-left'));
 assert(css.includes('.nav.menu-open .nav-inner'));assert(css.includes('.filters:not(.filters-open) .filter-options'));
 console.log('PASS: source registry, URL policy, XML, redirect limits, official-feed discovery, safe DOM, Pages-relative resources and CSP.');
+
+// News editorial policy: actual title evidence, exclusion overrides, multilingual and fail-closed.
+const {reviewNews,isRelevantNews,filterNews,NEWS_POLICY_VERSION}=await import('../web/assets/news-policy.mjs');
+const safeArticle=title=>({title,url:'https://science.example/news/article'});
+const rejected=[
+ 'حزب الله العراقي يتبنى هجوماً بمسيّرات استهدفت الكويت',
+ 'محبو هاري بوتر والنقاد يُدلون بآرائهم حول المسلسل التلفزيوني الجديد',
+ 'الجيش السوداني يُعلن صد هجمات من قوات الدعم السريع انطلاقاً من إثيوبيا، ومصر تدين انتهاك حدود السودان',
+ 'الجيش يختبر تقنية الذكاء الاصطناعي في الحرب','الملك تشارلز يتحدث عن التكنولوجيا',
+ 'Army develops AI drone technology for combat','Scientists research missile technology for military use',
+ 'Harry Potter television series uses new technology','Unknown general headline','Celebrity discusses AI technology',
+ 'El ejército desarrolla tecnología para la guerra','L’armée développe une technologie militaire',
+ 'Neue Technologie für den Krieg','Армия тестирует новую технологию','军事人工智能技术研究',
+ 'Tentera menguji teknologi baharu','Tecnologia para a guerra','Tecnologia militare e ricerca',
+ '新しい軍事技術の研究','군사 인공지능 연구','युद्ध में नई तकनीक'
+];
+const allowed=[
+ 'تطوير روبوت تعليمي جديد','اكتشاف بحثي في حماية النباتات','جزيئات جديدة لدراسة الطاقة الشمسية',
+ 'Scientists create a new solar cell','Students build robots for a science fair','A new quantum physics discovery',
+ 'Científicos descubren nuevas bacterias','Des chercheurs développent un laboratoire de physique',
+ 'Forschende entwickeln neue Solarzellen','Студенты разработали новый робот','科学家开发新型太阳能电池',
+ 'Pelajar membina robot untuk pendidikan','Pesquisa sobre energia renovável','Nuova ricerca in fisica quantistica',
+ '新しい物理学の研究','과학 연구와 교육','वैज्ञानिक अनुसंधान और शिक्षा'
+];
+for(const title of rejected)assert(!isRelevantNews(safeArticle(title)),title);
+for(const title of allowed)assert(isRelevantNews(safeArticle(title)),title);
+assert(!isRelevantNews({...safeArticle('New technology'),url:'https://science.example/news/politics/123'}));
+assert(!isRelevantNews(safeArticle('A promising scientific discovery'),{context:'Military research into weapons'}));
+assert(!isRelevantNews(safeArticle('Scientific discovery'),{sections:['Entertainment']}));
+assert(!isRelevantNews({...safeArticle('Scientific discovery'),id:'feed-bbcar-example'}));
+assert(!isRelevantNews({...safeArticle('General announcement'),category:'العلوم العامة'}));
+assert.equal(filterNews([...allowed.map(safeArticle),...rejected.map(safeArticle)]).items.length,allowed.length);
+const unsafeRss='<rss>'+item('https://science.example/war','Research into military weapons')+item('https://science.example/article','Harry Potter television series')+item('https://science.example/article2','Unknown headline')+item('https://science.example/valid','New physics discovery')+'</rss>';
+assert.equal(parseFeed(unsafeRss,f).length,1);
+const rssDisguised='<rss><item><title>New technology</title><link>https://science.example/new</link><pubDate>'+iso+'</pubDate><description>Military weapons research</description></item></rss>';
+assert.equal(parseFeed(rssDisguised,f).length,0);
+const rssSection='<rss><item><title>New technology</title><link>https://science.example/new</link><pubDate>'+iso+'</pubDate><category>Entertainment</category></item></rss>';
+assert.equal(parseFeed(rssSection,f).length,0);
+const maliciousStructured=await checkSource(f,async()=>new Response('<script type="application/ld+json">'+JSON.stringify({'@type':'NewsArticle',headline:'New technology',url:'https://science.example/entry',datePublished:iso,articleSection:'Politics'})+'</script>'));
+assert(!maliciousStructured.ok);
+assert(js.includes("if(!isRelevantNews(i))return false"));
+assert((await readFile('scripts/refresh-news.mjs','utf8')).includes('filterNews(previous.items)'));
+assert((await readFile('scripts/build-pages.mjs','utf8')).includes('filterNews(json.items)'));
+assert(NEWS_POLICY_VERSION.startsWith('strict-'));
+console.log('PASS: strict multilingual editorial policy, denied topics, section and summary vetoes, RSS/JSON-LD, stale snapshots and publication safeguards.');

@@ -46,7 +46,7 @@ const rules=[
 const categoryRules=[
  ['weather',/الطقس|مناخ/],['marine',/البحار|بحري|محيط/],['space',/فضاء/],['astronomy',/فلك/],['medicine',/الصحه|الصحة|الطب/],['robotics',/روبوت|هندسة/],['energy',/الطاقة/],['math',/رياضيات/],['chemistry',/كيمياء/],['physics',/فيزياء/],['biology',/الاحياء/],['earth',/الارض/],['nature',/البيئة|البيئه|تنوع حيوي/],['events',/مسابق|فرص|فعاليات/],['education',/التربية|التعليم|تعلم/],['technology',/التقنية|التكنولوجيا|برمجة/],['research',/الابحاث|ابحاث|البحث العلمي/]
 ];
-const headlineTopic=item=>rules.find(([,re])=>re.test(norm(item.title)))?.[0]||null;
+const headlineTopic=item=>{const title=norm(item.title);if(/\b(?:earth'?s? seasons|seasonal shifts?|seasons? (?:are|have|shift)|seasonal cycles?)\b|فصول الارض|تغير الفصول/.test(title))return 'earth';return rules.find(([,re])=>re.test(title))?.[0]||null;};
 export function classifyNews(item={}){
  const byTitle=headlineTopic(item);
  if(byTitle)return byTitle;

@@ -136,7 +136,9 @@ export function visualCandidates(item){
  if(item.kind==='news'){
   const base=selectNewsVisuals([item])[0],local=/ع[ُ]?مان/.test(item.country||'');
   // Only explicit headline matches justify a photograph; otherwise contextual graphic.
-  const choices=base.label==='مستجدات من المصدر'?[]:(local?(omanPools[base.topic]||[]):topicPools[base.topic]||[]);
+  const seasonal=/(?:earth.?s seasons|seasonal|فصول الارض|تغير الفصول)/i.test(item.title);
+  const vagueResearch=base.topic==='research'&&!/(?:laborator|experiment|research paper|journal|مختبر|تجربة|مجلة علمية)/i.test(item.title);
+  const choices=base.label==='مستجدات من المصدر'||vagueResearch?[]:seasonal?[sub('satellite'),n('earth'),sub('oman-wadi')]:(local?(omanPools[base.topic]||[]):topicPools[base.topic]||[]);
   return {...base,choices,label:base.label};
  }
  const source=getSourceProfile(item);if(source){const pool=sourceModePool[source.category]||[];const specific=source.domain==='science.nasa.gov'?dis('nasa-archive'):source.domain==='jpl.nasa.gov'?sub('satellite'):source.domain==='home.cern'?n('physics'):source.domain==='wro-association.org'?om('robot-event'):null;return {...source,mark:'◎',choices:[specific,...source.images,...pool]};}

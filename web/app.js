@@ -1,6 +1,7 @@
 'use strict';
 import {isRelevantNews} from './assets/news-policy.mjs';
 import {DISCOVERY_MODES,DISCOVERY_HUBS,getDiscoveryProfile,matchesDiscoveryMode,compareDiscovery,deadlineStatus} from './assets/discovery-details.mjs';
+import {makeExcerpt} from './assets/news-excerpt.mjs';
 import {selectCardsVisuals,homePhotos} from './assets/catalog-visuals.mjs';
 import {MODES,HUBS,getResourceProfile,resourceMode,resourcePriority} from './assets/resource-details.mjs';
 const byId=id=>document.getElementById(id);
@@ -84,7 +85,7 @@ const timeLabel=value=>{try{const d=new Date(value);return value&&Number.isFinit
 const safeData=a=>Array.isArray(a)?a.filter(i=>i&&typeof i.id==='string'&&typeof i.title==='string'&&safeURL(i.url)):[];
 const getFeed=()=>newsFeed;
 const newsRecord=n=>({...n,kind:'news',topic:n.category||'العلوم العامة',region:n.region||({'عُمان':'العالم العربي','البرازيل':'أمريكا اللاتينية','الصين':'آسيا','اليابان':'آسيا','الولايات المتحدة':'أمريكا الشمالية','سويسرا':'أوروبا','أوروبا / اليابان':'دولي'}[n.country]||'دولي'),language:n.language||'عربي',access:'حسب المصدر'});
-function updateAll(){const urls=new Set(),titles=new Set();newsFeed=[...live,...snapshot].filter(i=>{if(!isRelevantNews(i))return false;const title=normal(i.title);if(urls.has(i.url)||titles.has(title))return false;urls.add(i.url);titles.add(title);return true}).sort((a,b)=>(b.date||'').localeCompare(a.date||''));all=[...newsFeed.map(newsRecord),...catalog]}
+function updateAll(){const urls=new Set(),titles=new Set();newsFeed=[...live,...snapshot].map(i=>{if(!i.excerpt)return i;const excerpt=makeExcerpt(i.excerpt,i.title);return {...i,excerpt:excerpt||null,desc:excerpt||'اقرأ التفاصيل في المصدر الأصلي.'}}).filter(i=>{if(!isRelevantNews(i))return false;const title=normal(i.title);if(urls.has(i.url)||titles.has(title))return false;urls.add(i.url);titles.add(title);return true}).sort((a,b)=>(b.date||'').localeCompare(a.date||''));all=[...newsFeed.map(newsRecord),...catalog]}
 function updateFav(){byId('favCount').textContent=favorites.size}
 function toggleSave(item){if(favorites.has(item.id))favorites.delete(item.id);else if(favorites.size<500)favorites.add(item.id);try{localStorage.setItem('madar-favorites-v1',JSON.stringify([...favorites]))}catch{}updateFav();if(route!=='home'){if(route==='favorites')setBase();renderResults()}else renderFeature()}
 function favControl(i){const saved=favorites.has(i.id);const b=btn(saved?'★':'☆','save-btn'+(saved?' saved':''),()=>{toggleSave(i);const now=favorites.has(i.id);b.textContent=now?'★':'☆';b.classList.toggle('saved',now);b.setAttribute('aria-label',now?'إزالة من المفضلة':'حفظ في المفضلة');b.setAttribute('aria-pressed',String(now))});b.setAttribute('aria-label',saved?'إزالة من المفضلة':'حفظ في المفضلة');b.setAttribute('aria-pressed',String(saved));return b}

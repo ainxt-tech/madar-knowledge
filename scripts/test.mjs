@@ -131,3 +131,28 @@ assert.equal(getDiscoveryProfile(discovered.find(x=>x.title==='NASA Image Librar
 assert(js.includes('renderDiscoveryCard')&&js.includes('renderDiscoveryHub')&&js.includes('matchesDiscoveryMode(i,activityFilter)'));
 assert(html.includes('المكتبة الرقمية'));assert(css.includes('.discovery-card .discovery-art.card-thumb'));
 console.log('PASS: 26 discovery profiles, distinctive appropriate local images, accessible categories, date order and expired-date states.');
+
+// Every registered source has a reviewed identity and a locally bundled, context-matched photograph.
+const {SOURCE_MODES,SOURCE_IMAGE_PATHS,CURATED_SOURCE_COUNT,getSourceProfile,selectSourceVisuals,sourceDomain}=await import('../web/assets/source-visuals.mjs');
+const sourceVisuals=selectSourceVisuals(sources);
+assert.equal(sourceVisuals.length,sources.length);
+assert(CURATED_SOURCE_COUNT>=234);
+for(const [j,source] of sources.entries()){
+ const v=sourceVisuals[j];assert(v?.curated,source.title);assert.equal(v.domain,new URL(source.url).hostname.replace(/^www\./,''));
+ assert(SOURCE_MODES[v.category]);assert(v.images.includes(v.image));assert(!v.image.includes('://'));assert((await stat('web/assets/'+v.image+'.webp')).size>1000);
+}
+for(const image of SOURCE_IMAGE_PATHS)assert((await stat('web/assets/'+image+'.webp')).size>1000);
+const localSource=title=>sources.find(x=>x.title===title);
+assert.equal(getSourceProfile(localSource('جامعة السلطان قابوس')).category,'omanCampus');
+assert.equal(getSourceProfile(localSource('CERN')).category,'physics');
+assert.equal(getSourceProfile(localSource('NASA')).category,'orbit');
+assert.equal(getSourceProfile(localSource('World Robot Olympiad')).category,'competition');
+assert.equal(getSourceProfile(localSource('WHO')).category,'health');
+assert.equal(getSourceProfile(localSource('IEA')).category,'energy');
+assert.equal(getSourceProfile({kind:'news'}),null);
+assert.equal(sourceDomain('javascript:alert(1)'),'');assert.equal(sourceDomain('https://user@example.com/'),'');
+assert.equal(getSourceProfile({kind:'source',title:'New University',url:'https://example.edu/',topic:'العلوم'}).category,'campus');
+assert(new Set(sourceVisuals.slice(0,24).map(v=>v.image)).size>=15);
+assert(js.includes('renderSourceCard')&&js.includes('selectSourceVisuals(visible)')&&js.includes("image.loading='lazy'"));
+assert(css.includes('.source-card .source-art.card-thumb'));assert(html.includes("img-src 'self'"));
+console.log('PASS: '+sources.length+' source identities, curated categories, diverse local photographs, safe links and responsive source cards.');

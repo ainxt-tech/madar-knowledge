@@ -240,3 +240,24 @@ body.dialog-fallback-open:before{content:"";position:fixed;inset:0;background:#0
 @media(max-width:1050px){.discovery-hub .discovery-choices{grid-template-columns:repeat(4,minmax(0,1fr))}.discovery-card .discovery-art.card-thumb{height:185px}}
 @media(max-width:760px){.discovery-hub .discovery-choices{grid-template-columns:repeat(2,minmax(0,1fr))}.discovery-card .discovery-art.card-thumb{height:auto;aspect-ratio:16/9}.discovery-card .learning-title{font-size:20px}.discovery-guidance{font-size:12px}}
 @media(max-width:360px){.opportunity-dates{grid-template-columns:1fr}.discovery-hub .hub-choice b{font-size:12px}}
+
+/* Worldwide source directory — category photography and authentic domain identity. */
+.source-card .source-art.card-thumb{height:190px;position:relative;display:block;overflow:hidden;isolation:isolate;background:#295f56;color:#fff}
+.source-art .news-picture{position:absolute;inset:0;object-fit:cover;transition:transform .25s ease}
+.source-art:after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,#143d3855 0%,transparent 32%,transparent 54%,#102d2be8 100%);pointer-events:none}
+.source-art:hover .news-picture{transform:scale(1.035)}
+.source-art:focus-visible{outline:3px solid #189781;outline-offset:3px}
+.source-art-fallback{background:linear-gradient(125deg,#164c48,#6e947b)!important}
+.source-art-label,.source-art-note,.source-domain-row{position:absolute;z-index:1;line-height:1.55}
+.source-art-label{top:11px;inset-inline-start:11px;max-width:calc(100% - 22px);padding:5px 9px;border-radius:7px;background:#153833e8;border:1px solid #ffffff55;font-size:12px;font-weight:700}
+.source-art-note{bottom:41px;inset-inline-start:12px;padding:2px 6px;border-radius:5px;background:#152e34bf;color:white;font-size:10px}
+.source-domain-row{bottom:11px;inset-inline-start:12px;inset-inline-end:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:700}
+.source-domain{direction:ltr;unicode-bidi:isolate;min-width:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;font-family:Arial,sans-serif;letter-spacing:.2px}
+.source-external-mark{display:grid;place-items:center;flex:none;width:24px;height:24px;border:1px solid #ffffff75;border-radius:6px;font:17px/1 Arial,sans-serif}
+.source-card .source-title{text-align:start;font-size:19px}
+.source-card .source-description{line-height:1.7}
+.source-card .source-status{margin:0 0 12px;padding:6px 9px;align-self:flex-start;border-radius:7px}
+@media(max-width:1050px){.source-card .source-art.card-thumb{height:176px}}
+@media(max-width:760px){.source-card .source-art.card-thumb{height:auto;aspect-ratio:16/9}.source-card .source-title{font-size:18px}.source-art-label{font-size:11px}.source-domain-row{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.source-art:hover .news-picture{transform:none}}
+@media(hover:none){.source-art:hover .news-picture{transform:none}}

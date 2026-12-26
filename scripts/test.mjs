@@ -105,3 +105,29 @@ assert((await readFile('scripts/refresh-news.mjs','utf8')).includes('filterNews(
 assert((await readFile('scripts/build-pages.mjs','utf8')).includes('filterNews(json.items)'));
 assert(NEWS_POLICY_VERSION.startsWith('strict-'));
 console.log('PASS: strict multilingual editorial policy, denied topics, section and summary vetoes, RSS/JSON-LD, stale snapshots and publication safeguards.');
+
+// Opportunity and digital-library profiles, images, category filtering and date semantics.
+const {DISCOVERY_PROFILE_COUNT,DISCOVERY_HUBS,DISCOVERY_MODES,getDiscoveryProfile,matchesDiscoveryMode,compareDiscovery,deadlineStatus,todayInOman}=await import('../web/assets/discovery-details.mjs');
+const discovered=registry.catalog.filter(x=>DISCOVERY_HUBS[x.kind]);
+assert.equal(DISCOVERY_PROFILE_COUNT,26);assert.equal(discovered.length,26);
+assert.equal(discovered.filter(x=>x.kind==='opportunity').length,18);assert.equal(discovered.filter(x=>x.kind==='visual').length,8);
+const coverImages=new Set();
+for(const item of discovered){
+ const profile=getDiscoveryProfile(item);assert(profile,item.title);assert(DISCOVERY_MODES[profile.mode]);assert(DISCOVERY_HUBS[item.kind].modes.includes(profile.mode));
+ assert(profile.description.length>50&&profile.audience.length>5&&profile.activity.length>30&&profile.setup.length>30,item.title);
+ assert((await stat('web/assets/'+profile.image+'.webp')).size>1000,item.title);
+ assert(!coverImages.has(profile.image),'Repeated cover: '+item.title);coverImages.add(profile.image);
+ assert(matchesDiscoveryMode(item,profile.mode));assert(matchesDiscoveryMode(item,'all'));
+}
+const opportunities=discovered.filter(x=>x.kind==='opportunity'),dated=opportunities.filter(x=>matchesDiscoveryMode(x,'dated'));
+assert.equal(dated.length,3);assert.equal(opportunities.filter(x=>matchesDiscoveryMode(x,'oman')).length,2);
+assert.equal(todayInOman(new Date('2026-12-25T22:00:00Z')),'2026-12-26');
+const upcoming=[...opportunities].sort((a,b)=>compareDiscovery(a,b,'2026-12-26'));
+assert(upcoming[0].title.includes('Pitch Night'));assert(upcoming[1].title.includes('جامعة صحار'));assert(upcoming[2].title.includes('Junior Innovators'));
+assert.equal(deadlineStatus(upcoming[0],'2027-01-29'),'elapsed');assert.equal(deadlineStatus(upcoming[0],'2027-01-28'),'today');
+assert.equal(deadlineStatus(opportunities.find(x=>x.title==='FIRST'),'2026-12-26'),'unknown');
+const later=[...opportunities].sort((a,b)=>compareDiscovery(a,b,'2027-07-01'));assert.equal(deadlineStatus(later[0],'2027-07-01'),'unknown');assert.equal(deadlineStatus(later.at(-1),'2027-07-01'),'elapsed');
+assert.equal(getDiscoveryProfile(discovered.find(x=>x.title==='NASA Image Library')).mode,'space');
+assert(js.includes('renderDiscoveryCard')&&js.includes('renderDiscoveryHub')&&js.includes('matchesDiscoveryMode(i,activityFilter)'));
+assert(html.includes('المكتبة الرقمية'));assert(css.includes('.discovery-card .discovery-art.card-thumb'));
+console.log('PASS: 26 discovery profiles, distinctive appropriate local images, accessible categories, date order and expired-date states.');

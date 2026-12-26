@@ -210,3 +210,33 @@ body.dialog-fallback-open:before{content:"";position:fixed;inset:0;background:#0
 }
 @media(max-width:1050px){@supports(padding:max(0px,1px)){.shell{width:auto;margin-left:max(14px,env(safe-area-inset-left));margin-right:max(14px,env(safe-area-inset-right))}}}
 @media(hover:none){.role:hover,.world-card:hover,.learning-card:hover,.hub-choice:hover{transform:none}}
+
+/* Opportunity guide and the digital collection: meaningful photos and touch-friendly category navigation. */
+.discovery-hub .hub-heading{margin-bottom:2px}
+.discovery-hub .discovery-choices{grid-template-columns:repeat(auto-fit,minmax(138px,1fr))}
+.discovery-hub .discovery-choices .hub-choice{min-height:66px}
+.discovery-guidance{display:flex;align-items:flex-start;gap:9px;margin-top:14px;padding:11px 13px;background:#f4f7f3;border:1px solid #e1e8df;border-radius:9px;color:#43675b;font-size:13px;line-height:1.7}
+.guidance-dot{width:8px;height:8px;border-radius:50%;background:#2f9477;margin-top:7px;flex:none}
+.discovery-card .discovery-art.card-thumb{height:196px;background:#286558}
+.discovery-card .discovery-art img{object-fit:cover;object-position:center}
+.discovery-image-note{position:absolute;z-index:2;left:10px;top:10px;background:#193c35d9;color:#fff;padding:3px 7px;border-radius:6px;font-size:10px;line-height:1.55}
+.discovery-card .learning-title{font-size:20px;line-height:1.5}
+.discovery-card .learning-description{margin-bottom:13px}
+.discovery-card .discovery-state{background:#eaf1ec;color:#246352}
+.discovery-card .state-upcoming,.discovery-card .state-today{background:#dceee2;color:#155d40}
+.discovery-card .state-elapsed{background:#edece8;color:#69665e}
+.discovery-card .state-unknown{background:#edf2ec;color:#496657}
+.opportunity-dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;background:#edf5ef;border:1px solid #d9e9dd;border-radius:10px;padding:10px 12px;margin:0 0 13px}
+.opportunity-dates>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.opportunity-dates small{font-size:12px;color:#4b6d60}
+.opportunity-dates time{font-size:15px;font-weight:800;color:#195e49}
+.opportunity-dates.expired{background:#f5f3ef;border-color:#e8e3d8}
+.opportunity-dates.expired time{color:#6e695b}
+.discovery-audience{padding:0 0 12px;margin:0 0 10px;border-bottom:1px solid #e9eeea}
+.discovery-audience b{color:#1a6752;font-size:12px}
+.discovery-card .discovery-audience p{margin:2px 0 0;color:#4d6961;font-size:13px;line-height:1.65}
+.discovery-card .learning-details summary{font-size:14px}
+.discovery-card .learning-meta{margin-bottom:8px}
+@media(max-width:1050px){.discovery-hub .discovery-choices{grid-template-columns:repeat(4,minmax(0,1fr))}.discovery-card .discovery-art.card-thumb{height:185px}}
+@media(max-width:760px){.discovery-hub .discovery-choices{grid-template-columns:repeat(2,minmax(0,1fr))}.discovery-card .discovery-art.card-thumb{height:auto;aspect-ratio:16/9}.discovery-card .learning-title{font-size:20px}.discovery-guidance{font-size:12px}}
+@media(max-width:360px){.opportunity-dates{grid-template-columns:1fr}.discovery-hub .hub-choice b{font-size:12px}}

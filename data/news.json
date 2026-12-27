@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "feed-source-180-79spj4",
+      "title": "Particle and nuclear physics: highlights of 2026",
+      "desc": "New type of radioactive decay and antimatter spectroscopy are amongst our favourites The post Particle and nuclear physics: highlights of 2026 appeared…",
+      "excerpt": "New type of radioactive decay and antimatter spectroscopy are amongst our favourites The post Particle and nuclear physics: highlights of 2026 appeared…",
+      "url": "https://physicsworld.com/a/particle-and-nuclear-physics-highlights-of-2026/",
+      "date": "2026-12-27T10:00:33.000Z",
+      "source": "Physics World",
+      "country": "بريطانيا",
+      "region": "أوروبا",
+      "category": "الفيزياء",
+      "type": "العلوم",
+      "language": "إنجليزي",
+      "photo": "science",
+      "live": true
+    },
+    {
+      "id": "feed-bbc-zcxudr",
+      "title": "The sky's the limit - what can you do with a school that cost £1?",
+      "desc": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+      "excerpt": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T09:22:35.000Z",
+      "source": "BBC Science",
+      "country": "بريطانيا",
+      "region": "أوروبا",
+      "category": "العلوم العامة",
+      "type": "العلوم",
+      "language": "إنجليزي",
+      "photo": "science",
+      "live": true
+    },
+    {
+      "id": "feed-bbc-1w4zory",
+      "title": "Rise in rare bird sightings part of climate change",
+      "desc": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+      "excerpt": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T07:08:19.000Z",
+      "source": "BBC Science",
+      "country": "بريطانيا",
+      "region": "أوروبا",
+      "category": "العلوم العامة",
+      "type": "العلوم",
+      "language": "إنجليزي",
+      "photo": "science",
+      "live": true
+    },
+    {
       "id": "feed-source-171-1fkozgb",
       "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
       "desc": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling…",
@@ -295,22 +343,6 @@
       "excerpt": null,
       "url": "https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time",
       "date": "2026-12-26T03:00:00.000Z",
-      "source": "ScienceAlert",
-      "country": "أستراليا",
-      "region": "أوقيانوسيا",
-      "category": "العلوم العامة",
-      "type": "العلوم",
-      "language": "إنجليزي",
-      "photo": "science",
-      "live": true
-    },
-    {
-      "id": "feed-source-174-108lk1d",
-      "title": "Earth's Seasons Are Strangely Out of Sync, Scientists Detect From Space",
-      "desc": "لم ينشر المصدر نبذة مختصرة؛ اقرأ التفاصيل في المصدر الأصلي.",
-      "excerpt": null,
-      "url": "https://www.sciencealert.com/earths-seasons-are-strangely-out-of-sync-scientists-detect-from-space",
-      "date": "2026-12-25T21:00:00.000Z",
       "source": "ScienceAlert",
       "country": "أستراليا",
       "region": "أوقيانوسيا",
@@ -1441,43 +1473,11 @@
       "live": true
     },
     {
-      "id": "feed-source-238-1i4r0a2",
-      "title": "The mediating role of self-esteem between self-efficacy and professional identity among nursing students in higher vocational colleges: a cross-sectional study",
-      "desc": "BackgroundProfessional identity is relevant to the educational experiences and career development of nursing students in higher vocational colleges. However, the relationship between…",
-      "excerpt": "BackgroundProfessional identity is relevant to the educational experiences and career development of nursing students in higher vocational colleges. However, the relationship between…",
-      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2036127",
-      "date": "2026-12-24T00:00:00.000Z",
-      "source": "Frontiers in Education",
-      "country": "سويسرا",
-      "region": "أوروبا",
-      "category": "التربية",
-      "type": "التعليم",
-      "language": "إنجليزي",
-      "photo": "research",
-      "live": true
-    },
-    {
-      "id": "feed-source-238-7u0cxp",
-      "title": "Cooperative learning and social skills in education: cross-database bibliometric mapping and institutional implications for higher education",
-      "desc": "IntroductionCooperative learning is both a pedagogical strategy and a social organization of learning through which students develop interpersonal competencies. Yet research connecting…",
-      "excerpt": "IntroductionCooperative learning is both a pedagogical strategy and a social organization of learning through which students develop interpersonal competencies. Yet research connecting…",
-      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2022804",
-      "date": "2026-12-24T00:00:00.000Z",
-      "source": "Frontiers in Education",
-      "country": "سويسرا",
-      "region": "أوروبا",
-      "category": "التربية",
-      "type": "التعليم",
-      "language": "إنجليزي",
-      "photo": "research",
-      "live": true
-    },
-    {
-      "id": "feed-source-238-1p0c91z",
-      "title": "Carrying the digital burden: educator labour and the hidden privatisation of adult learning in South African community learning centres",
-      "desc": "IntroductionDigital transformation in education is commonly framed around infrastructure, access, digital competence and technology adoption. Less attention has been paid to the…",
-      "excerpt": "IntroductionDigital transformation in education is commonly framed around infrastructure, access, digital competence and technology adoption. Less attention has been paid to the…",
-      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2019314",
+      "id": "feed-source-238-x36t2z",
+      "title": "A lean employability model based on design thinking to optimize Peruvian university students’ internship application experience",
+      "desc": "In Peru, university students face considerable uncertainty when searching for their first internship, because the digital tools available to them are not…",
+      "excerpt": "In Peru, university students face considerable uncertainty when searching for their first internship, because the digital tools available to them are not…",
+      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2048738",
       "date": "2026-12-24T00:00:00.000Z",
       "source": "Frontiers in Education",
       "country": "سويسرا",
@@ -1505,11 +1505,27 @@
       "live": true
     },
     {
-      "id": "feed-source-238-181j222",
-      "title": "When home becomes school: family functioning, stress and coping in homeschooling families",
-      "desc": "BackgroundHomeschooling is a learner-centred educational alternative to mainstream education. This study explores the perceptions of the primary educator-parent regarding the interplay between…",
-      "excerpt": "BackgroundHomeschooling is a learner-centred educational alternative to mainstream education. This study explores the perceptions of the primary educator-parent regarding the interplay between…",
-      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.1995511",
+      "id": "feed-source-238-1t30ouj",
+      "title": "Effects of an online supervision-based coach training package on coach, teacher, and student outcomes for children with autism spectrum disorder",
+      "desc": "IntroductionThis study examined the multilevel effects of a coach training package consisting of online professional development in-service training and supervision via online…",
+      "excerpt": "IntroductionThis study examined the multilevel effects of a coach training package consisting of online professional development in-service training and supervision via online…",
+      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2013730",
+      "date": "2026-12-24T00:00:00.000Z",
+      "source": "Frontiers in Education",
+      "country": "سويسرا",
+      "region": "أوروبا",
+      "category": "التربية",
+      "type": "التعليم",
+      "language": "إنجليزي",
+      "photo": "research",
+      "live": true
+    },
+    {
+      "id": "feed-source-238-1i4r0a2",
+      "title": "The mediating role of self-esteem between self-efficacy and professional identity among nursing students in higher vocational colleges: a cross-sectional study",
+      "desc": "BackgroundProfessional identity is relevant to the educational experiences and career development of nursing students in higher vocational colleges. However, the relationship between…",
+      "excerpt": "BackgroundProfessional identity is relevant to the educational experiences and career development of nursing students in higher vocational colleges. However, the relationship between…",
+      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2036127",
       "date": "2026-12-24T00:00:00.000Z",
       "source": "Frontiers in Education",
       "country": "سويسرا",
@@ -1537,11 +1553,11 @@
       "live": true
     },
     {
-      "id": "feed-source-238-x36t2z",
-      "title": "A lean employability model based on design thinking to optimize Peruvian university students’ internship application experience",
-      "desc": "In Peru, university students face considerable uncertainty when searching for their first internship, because the digital tools available to them are not…",
-      "excerpt": "In Peru, university students face considerable uncertainty when searching for their first internship, because the digital tools available to them are not…",
-      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2048738",
+      "id": "feed-source-238-7u0cxp",
+      "title": "Cooperative learning and social skills in education: cross-database bibliometric mapping and institutional implications for higher education",
+      "desc": "IntroductionCooperative learning is both a pedagogical strategy and a social organization of learning through which students develop interpersonal competencies. Yet research connecting…",
+      "excerpt": "IntroductionCooperative learning is both a pedagogical strategy and a social organization of learning through which students develop interpersonal competencies. Yet research connecting…",
+      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2022804",
       "date": "2026-12-24T00:00:00.000Z",
       "source": "Frontiers in Education",
       "country": "سويسرا",
@@ -1569,11 +1585,27 @@
       "live": true
     },
     {
-      "id": "feed-source-238-1t30ouj",
-      "title": "Effects of an online supervision-based coach training package on coach, teacher, and student outcomes for children with autism spectrum disorder",
-      "desc": "IntroductionThis study examined the multilevel effects of a coach training package consisting of online professional development in-service training and supervision via online…",
-      "excerpt": "IntroductionThis study examined the multilevel effects of a coach training package consisting of online professional development in-service training and supervision via online…",
-      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2013730",
+      "id": "feed-source-238-1p0c91z",
+      "title": "Carrying the digital burden: educator labour and the hidden privatisation of adult learning in South African community learning centres",
+      "desc": "IntroductionDigital transformation in education is commonly framed around infrastructure, access, digital competence and technology adoption. Less attention has been paid to the…",
+      "excerpt": "IntroductionDigital transformation in education is commonly framed around infrastructure, access, digital competence and technology adoption. Less attention has been paid to the…",
+      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.2019314",
+      "date": "2026-12-24T00:00:00.000Z",
+      "source": "Frontiers in Education",
+      "country": "سويسرا",
+      "region": "أوروبا",
+      "category": "التربية",
+      "type": "التعليم",
+      "language": "إنجليزي",
+      "photo": "research",
+      "live": true
+    },
+    {
+      "id": "feed-source-238-181j222",
+      "title": "When home becomes school: family functioning, stress and coping in homeschooling families",
+      "desc": "BackgroundHomeschooling is a learner-centred educational alternative to mainstream education. This study explores the perceptions of the primary educator-parent regarding the interplay between…",
+      "excerpt": "BackgroundHomeschooling is a learner-centred educational alternative to mainstream education. This study explores the perceptions of the primary educator-parent regarding the interplay between…",
+      "url": "https://www.frontiersin.org/articles/10.3389/feduc.2026.1995511",
       "date": "2026-12-24T00:00:00.000Z",
       "source": "Frontiers in Education",
       "country": "سويسرا",
@@ -1841,11 +1873,11 @@
       "live": true
     },
     {
-      "id": "feed-source-176-1480i",
-      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-      "desc": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-      "excerpt": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-      "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+      "id": "feed-source-176-11pz30o",
+      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+      "desc": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to…",
+      "excerpt": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to…",
+      "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
       "date": "2026-12-23T16:00:00.000Z",
       "source": "Space.com",
       "country": "الولايات المتحدة",
@@ -1857,11 +1889,11 @@
       "live": true
     },
     {
-      "id": "feed-source-176-11pz30o",
-      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-      "desc": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to…",
-      "excerpt": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to…",
-      "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+      "id": "feed-source-176-1480i",
+      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+      "desc": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+      "excerpt": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+      "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
       "date": "2026-12-23T16:00:00.000Z",
       "source": "Space.com",
       "country": "الولايات المتحدة",
@@ -2657,22 +2689,6 @@
       "live": true
     },
     {
-      "id": "feed-source-56-1towr6j",
-      "title": "Biological clocks can give very different results at different times of the day",
-      "desc": "Clocks that gauge our biological age, which can diverge from our chronological one, are increasingly popular. But the results of two tests…",
-      "excerpt": "Clocks that gauge our biological age, which can diverge from our chronological one, are increasingly popular. But the results of two tests…",
-      "url": "https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/",
-      "date": "2026-12-22T17:00:00.000Z",
-      "source": "New Scientist",
-      "country": "بريطانيا",
-      "region": "أوروبا",
-      "category": "العلوم العامة",
-      "type": "العلوم",
-      "language": "إنجليزي",
-      "photo": "research",
-      "live": true
-    },
-    {
       "id": "feed-source-231-1lr2vsj",
       "title": "È una “stella” laser la prima luce di Micado",
       "desc": "Il 14 dicembre Micado ha visto la prima luce nei laboratori del Max Planck Institute nella periferia di Monaco di Baviera. È…",
@@ -2891,22 +2907,6 @@
       "country": "الولايات المتحدة",
       "region": "أمريكا الشمالية",
       "category": "الابتكار والهندسة",
-      "type": "العلوم",
-      "language": "إنجليزي",
-      "photo": "science",
-      "live": true
-    },
-    {
-      "id": "feed-bbc-qvl1qk",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "desc": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "excerpt": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T12:25:25.000Z",
-      "source": "BBC Science",
-      "country": "بريطانيا",
-      "region": "أوروبا",
-      "category": "العلوم العامة",
       "type": "العلوم",
       "language": "إنجليزي",
       "photo": "science",
@@ -4187,22 +4187,6 @@
       "country": "بريطانيا",
       "region": "أوروبا",
       "category": "الفيزياء",
-      "type": "العلوم",
-      "language": "إنجليزي",
-      "photo": "science",
-      "live": true
-    },
-    {
-      "id": "feed-source-178-iav6bd",
-      "title": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
-      "desc": "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of…",
-      "excerpt": "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of…",
-      "url": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
-      "date": "2026-12-19T01:21:05.000Z",
-      "source": "Universe Today",
-      "country": "كندا",
-      "region": "أمريكا الشمالية",
-      "category": "الفلك والفضاء",
       "type": "العلوم",
       "language": "إنجليزي",
       "photo": "science",
@@ -5645,22 +5629,6 @@
       "category": "الفلك والفضاء",
       "type": "العلوم",
       "language": "إيطالي",
-      "photo": "science",
-      "live": true
-    },
-    {
-      "id": "feed-source-180-nvbxfd",
-      "title": "Closing the gap in cosmic magnetogenesis",
-      "desc": "Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them…",
-      "excerpt": "Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them…",
-      "url": "https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/",
-      "date": "2026-12-16T08:18:44.000Z",
-      "source": "Physics World",
-      "country": "بريطانيا",
-      "region": "أوروبا",
-      "category": "الفيزياء",
-      "type": "العلوم",
-      "language": "إنجليزي",
       "photo": "science",
       "live": true
     },
@@ -11953,13 +11921,13 @@
     }
   ],
   "meta": {
-    "ok": 112,
-    "activePublishers": 101,
+    "ok": 110,
+    "activePublishers": 99,
     "total": 269,
     "checked": 269,
     "directoryTotal": 257,
     "directoryChecked": 257,
-    "checkedAt": "2026-12-27T02:39:57.855Z",
+    "checkedAt": "2026-12-27T10:27:34.697Z",
     "scheduled": true,
     "editorialPolicy": "strict-2026-12-26",
     "removedFromPrevious": 0,
@@ -11969,7 +11937,7 @@
         "name": "Abu Dhabi Media Office — Education",
         "directoryId": "source-167",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -11979,7 +11947,7 @@
         "name": "UNESCO-UNEVOC",
         "directoryId": "source-168",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
         "items": 0
@@ -11989,7 +11957,7 @@
         "name": "RIKEN",
         "directoryId": "source-90",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 7
@@ -11999,7 +11967,7 @@
         "name": "NASA JPL",
         "directoryId": "source-37",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
         "items": 0
@@ -12009,7 +11977,7 @@
         "name": "NASA",
         "directoryId": "source-36",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
         "items": 0
@@ -12019,7 +11987,7 @@
         "name": "ScienceDaily",
         "directoryId": "source-40",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12029,7 +11997,7 @@
         "name": "ScienceDaily",
         "directoryId": "source-40",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12039,7 +12007,7 @@
         "name": "MIT News",
         "directoryId": "source-39",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12049,7 +12017,7 @@
         "name": "BBC Science",
         "directoryId": "source-57",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12059,7 +12027,7 @@
         "name": "Nature",
         "directoryId": "source-54",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
         "items": 0
@@ -12069,7 +12037,7 @@
         "name": "SciDev.Net",
         "directoryId": "source-60",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
         "items": 0
@@ -12079,7 +12047,7 @@
         "name": "ESA",
         "directoryId": "source-158",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 9
@@ -12089,7 +12057,7 @@
         "name": "Phys.org",
         "directoryId": "source-171",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12099,7 +12067,7 @@
         "name": "Science (AAAS)",
         "directoryId": "source-41",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 5
@@ -12109,7 +12077,7 @@
         "name": "Science News",
         "directoryId": "source-172",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 6
@@ -12119,7 +12087,7 @@
         "name": "Quanta Magazine",
         "directoryId": "source-173",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12129,17 +12097,17 @@
         "name": "ScienceAlert",
         "directoryId": "source-174",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
-        "items": 5
+        "items": 4
       },
       {
         "id": "source-175",
         "name": "Live Science",
         "directoryId": "source-175",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12149,7 +12117,7 @@
         "name": "Space.com",
         "directoryId": "source-176",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12159,7 +12127,7 @@
         "name": "Smithsonian Magazine",
         "directoryId": "source-50",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 9
@@ -12169,7 +12137,7 @@
         "name": "Astronomy Magazine",
         "directoryId": "source-177",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 3
@@ -12179,17 +12147,17 @@
         "name": "Universe Today",
         "directoryId": "source-178",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
-        "items": 10
+        "items": 9
       },
       {
         "id": "source-179",
         "name": "Eos (AGU)",
         "directoryId": "source-179",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12199,7 +12167,7 @@
         "name": "Physics World",
         "directoryId": "source-180",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12209,7 +12177,7 @@
         "name": "Science News Explores",
         "directoryId": "source-181",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 9
@@ -12219,7 +12187,7 @@
         "name": "The Hechinger Report",
         "directoryId": "source-182",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 5
@@ -12229,7 +12197,7 @@
         "name": "The 74",
         "directoryId": "source-183",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12239,7 +12207,7 @@
         "name": "EdSurge",
         "directoryId": "source-184",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12249,7 +12217,7 @@
         "name": "Education Next",
         "directoryId": "source-185",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 7
@@ -12259,7 +12227,7 @@
         "name": "Getting Smart",
         "directoryId": "source-186",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12269,7 +12237,7 @@
         "name": "TeachThought",
         "directoryId": "source-187",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 8
@@ -12279,7 +12247,7 @@
         "name": "Teacher Toolkit",
         "directoryId": "source-188",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12289,7 +12257,7 @@
         "name": "Teachwire",
         "directoryId": "source-189",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 8
@@ -12299,7 +12267,7 @@
         "name": "EdTechReview",
         "directoryId": "source-190",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 7
@@ -12309,7 +12277,7 @@
         "name": "Tech & Learning",
         "directoryId": "source-191",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12319,7 +12287,7 @@
         "name": "Harvard Gazette",
         "directoryId": "source-49",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 8
@@ -12329,7 +12297,7 @@
         "name": "Caltech",
         "directoryId": "source-192",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 5
@@ -12339,7 +12307,7 @@
         "name": "UC Berkeley News",
         "directoryId": "source-193",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 3
@@ -12349,7 +12317,7 @@
         "name": "University of Michigan",
         "directoryId": "source-194",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 3
@@ -12359,7 +12327,7 @@
         "name": "Washington University St Louis",
         "directoryId": "source-195",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 1
@@ -12369,7 +12337,7 @@
         "name": "Futurity",
         "directoryId": "source-196",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 1
@@ -12379,7 +12347,7 @@
         "name": "UC Irvine",
         "directoryId": "source-197",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12389,7 +12357,7 @@
         "name": "University of British Columbia",
         "directoryId": "source-198",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 6
@@ -12399,7 +12367,7 @@
         "name": "Kyoto University",
         "directoryId": "source-199",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12409,7 +12377,7 @@
         "name": "National University of Singapore",
         "directoryId": "source-107",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 5
@@ -12419,7 +12387,7 @@
         "name": "أخبار الأمم المتحدة — التعليم",
         "directoryId": "source-200",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 6
@@ -12429,7 +12397,7 @@
         "name": "Science Media Centre NZ",
         "directoryId": "source-201",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 3
@@ -12439,7 +12407,7 @@
         "name": "SANBI",
         "directoryId": "source-202",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12449,7 +12417,7 @@
         "name": "Forskning.se",
         "directoryId": "source-203",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12459,7 +12427,7 @@
         "name": "PLOS Biology",
         "directoryId": "source-204",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12469,7 +12437,7 @@
         "name": "eLife",
         "directoryId": "source-205",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12479,7 +12447,7 @@
         "name": "Society for Science",
         "directoryId": "source-206",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 6
@@ -12489,7 +12457,7 @@
         "name": "Science Media Centre UK",
         "directoryId": "source-207",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 7
@@ -12499,7 +12467,7 @@
         "name": "Nigerian Academy of Science",
         "directoryId": "source-141",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 3
@@ -12509,7 +12477,7 @@
         "name": "International Science Council",
         "directoryId": "source-160",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
         "items": 0
@@ -12519,7 +12487,7 @@
         "name": "Open Education Global",
         "directoryId": "source-208",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 2
@@ -12529,7 +12497,7 @@
         "name": "Maths Careers",
         "directoryId": "source-209",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 3
@@ -12539,7 +12507,7 @@
         "name": "Mongabay",
         "directoryId": "source-210",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 11
@@ -12549,7 +12517,7 @@
         "name": "Dialogue Earth",
         "directoryId": "source-211",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 1
@@ -12559,7 +12527,7 @@
         "name": "Carbon Brief",
         "directoryId": "source-212",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 1
@@ -12569,7 +12537,7 @@
         "name": "Renewable Energy World",
         "directoryId": "source-213",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 3
@@ -12579,7 +12547,7 @@
         "name": "IEEE Spectrum",
         "directoryId": "source-214",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12589,7 +12557,7 @@
         "name": "Robotics and Automation News",
         "directoryId": "source-215",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12599,7 +12567,7 @@
         "name": "MIT Technology Review",
         "directoryId": "source-216",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 6
@@ -12609,7 +12577,7 @@
         "name": "Science in Poland (Nauka w Polsce)",
         "directoryId": "source-217",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 9
@@ -12619,7 +12587,7 @@
         "name": "Asian Scientist Magazine",
         "directoryId": "source-218",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 11
@@ -12629,7 +12597,7 @@
         "name": "Mongabay India",
         "directoryId": "source-219",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 6
@@ -12639,7 +12607,7 @@
         "name": "Australian Geographic",
         "directoryId": "source-220",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12649,7 +12617,7 @@
         "name": "Education Hub",
         "directoryId": "source-221",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 6
@@ -12659,7 +12627,7 @@
         "name": "Research ICT Africa",
         "directoryId": "source-222",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 1
@@ -12669,7 +12637,7 @@
         "name": "SciELO em Perspectiva",
         "directoryId": "source-223",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12679,7 +12647,7 @@
         "name": "Pesquisa FAPESP",
         "directoryId": "source-124",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 8
@@ -12689,7 +12657,7 @@
         "name": "Ciencia UANL",
         "directoryId": "source-224",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 2
@@ -12699,7 +12667,7 @@
         "name": "Agencia CyTA",
         "directoryId": "source-225",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 8
@@ -12709,7 +12677,7 @@
         "name": "Ciencia del Sur",
         "directoryId": "source-226",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 2
@@ -12719,7 +12687,7 @@
         "name": "Ciencia en Chile",
         "directoryId": "source-227",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
         "items": 0
@@ -12729,7 +12697,7 @@
         "name": "EDUCACIÓN 3.0",
         "directoryId": "source-228",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 2
@@ -12739,7 +12707,7 @@
         "name": "Scinexx",
         "directoryId": "source-229",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
         "items": 0
@@ -12749,7 +12717,7 @@
         "name": "Inserm",
         "directoryId": "source-67",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 1
@@ -12759,7 +12727,7 @@
         "name": "Scienza in rete",
         "directoryId": "source-230",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 10
@@ -12769,7 +12737,7 @@
         "name": "INAF Media",
         "directoryId": "source-231",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 3
@@ -12778,18 +12746,18 @@
         "id": "source-72",
         "name": "ASI",
         "directoryId": "source-72",
-        "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "ok": false,
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
-        "message": "خلاصة صالحة",
-        "items": 12
+        "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
+        "items": 0
       },
       {
         "id": "source-232",
         "name": "Institute of Physics",
         "directoryId": "source-232",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 7
@@ -12799,7 +12767,7 @@
         "name": "World Robot Olympiad",
         "directoryId": "source-233",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 9
@@ -12809,7 +12777,7 @@
         "name": "European Science Education Research Association",
         "directoryId": "source-234",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12819,7 +12787,7 @@
         "name": "Science Advances",
         "directoryId": "source-235",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12829,7 +12797,7 @@
         "name": "Journal of STEM Education",
         "directoryId": "source-236",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة غير متاحة أو لا تتضمن أخبارًا حديثة",
         "items": 0
@@ -12839,7 +12807,7 @@
         "name": "PLOS Computational Biology",
         "directoryId": "source-237",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 10
@@ -12849,7 +12817,7 @@
         "name": "Frontiers in Education",
         "directoryId": "source-238",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12859,7 +12827,7 @@
         "name": "PLOS ONE",
         "directoryId": "source-239",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 8
@@ -12869,7 +12837,7 @@
         "name": "PLOS Digital Health",
         "directoryId": "source-240",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 10
@@ -12879,7 +12847,7 @@
         "name": "Ars Technica Science",
         "directoryId": "source-241",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 7
@@ -12889,7 +12857,7 @@
         "name": "Knowable Magazine",
         "directoryId": "source-242",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 9
@@ -12899,7 +12867,7 @@
         "name": "IndiaBioscience",
         "directoryId": "source-243",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 8
@@ -12909,7 +12877,7 @@
         "name": "Ciencia UNAM",
         "directoryId": "source-244",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 1
@@ -12919,7 +12887,7 @@
         "name": "Jornal da USP",
         "directoryId": "source-245",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 7
@@ -12929,7 +12897,7 @@
         "name": "ComCiência",
         "directoryId": "source-246",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -12939,7 +12907,7 @@
         "name": "The Learning Scientists",
         "directoryId": "source-247",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 7
@@ -12949,7 +12917,7 @@
         "name": "مؤسسة قطر",
         "directoryId": "source-15",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 12
@@ -12959,7 +12927,7 @@
         "name": "جامعة خليفة",
         "directoryId": "source-12",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 11
@@ -12969,7 +12937,7 @@
         "name": "THE Journal",
         "directoryId": "source-248",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 6
@@ -12979,7 +12947,7 @@
         "name": "Teach Magazine",
         "directoryId": "source-249",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 3
@@ -12989,7 +12957,7 @@
         "name": "EdTech Magazine",
         "directoryId": "source-250",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 7
@@ -12999,7 +12967,7 @@
         "name": "The Conversation AU Education",
         "directoryId": "source-251",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 10
@@ -13009,7 +12977,7 @@
         "name": "JST",
         "directoryId": "source-91",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 2
@@ -13019,7 +12987,7 @@
         "name": "The Conversation Africa Science",
         "directoryId": "source-252",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 10
@@ -13029,7 +12997,7 @@
         "name": "TWAS",
         "directoryId": "source-253",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 1
@@ -13039,7 +13007,7 @@
         "name": "Anthropocene Magazine",
         "directoryId": "source-254",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 9
@@ -13049,7 +13017,7 @@
         "name": "IDRC",
         "directoryId": "source-255",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 4
@@ -13059,7 +13027,7 @@
         "name": "SciELO noticias",
         "directoryId": "source-256",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 5
@@ -13069,7 +13037,7 @@
         "name": "جامعة السلطان قابوس — مجلة العلوم",
         "directoryId": "source-257",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة صالحة",
         "items": 9
@@ -13079,7 +13047,7 @@
         "name": "وزارة التربية والتعليم",
         "directoryId": "source-1",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13089,7 +13057,7 @@
         "name": "وزارة التعليم العالي والبحث العلمي والابتكار",
         "directoryId": "source-2",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13099,7 +13067,7 @@
         "name": "جامعة السلطان قابوس",
         "directoryId": "source-3",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13109,7 +13077,7 @@
         "name": "جامعة التقنية والعلوم التطبيقية",
         "directoryId": "source-4",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13119,7 +13087,7 @@
         "name": "وكالة الأنباء العُمانية",
         "directoryId": "source-5",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13129,7 +13097,7 @@
         "name": "هيئة البيئة",
         "directoryId": "source-6",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13139,9 +13107,9 @@
         "name": "المتحف الوطني",
         "directoryId": "source-7",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
       },
       {
@@ -13149,7 +13117,7 @@
         "name": "KAUST",
         "directoryId": "source-8",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13159,9 +13127,9 @@
         "name": "KACST",
         "directoryId": "source-9",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
+        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
       },
       {
@@ -13169,7 +13137,7 @@
         "name": "موهبة",
         "directoryId": "source-10",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13179,7 +13147,7 @@
         "name": "وزارة التعليم",
         "directoryId": "source-11",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13189,7 +13157,7 @@
         "name": "مركز محمد بن راشد للفضاء",
         "directoryId": "source-13",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13199,7 +13167,7 @@
         "name": "وزارة التربية والتعليم",
         "directoryId": "source-14",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13209,7 +13177,7 @@
         "name": "جامعة قطر",
         "directoryId": "source-16",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13219,7 +13187,7 @@
         "name": "مؤسسة الكويت للتقدم العلمي",
         "directoryId": "source-17",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13229,7 +13197,7 @@
         "name": "جامعة الكويت",
         "directoryId": "source-18",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13239,7 +13207,7 @@
         "name": "جامعة البحرين",
         "directoryId": "source-19",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13249,7 +13217,7 @@
         "name": "أكاديمية البحث العلمي والتكنولوجيا",
         "directoryId": "source-20",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13259,7 +13227,7 @@
         "name": "بنك المعرفة المصري",
         "directoryId": "source-21",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13269,7 +13237,7 @@
         "name": "الجمعية العلمية الملكية",
         "directoryId": "source-22",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13279,7 +13247,7 @@
         "name": "جامعة العلوم والتكنولوجيا الأردنية",
         "directoryId": "source-23",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13289,7 +13257,7 @@
         "name": "جامعة محمد السادس متعددة التخصصات",
         "directoryId": "source-24",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13299,7 +13267,7 @@
         "name": "وزارة التعليم العالي والبحث العلمي",
         "directoryId": "source-25",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13309,7 +13277,7 @@
         "name": "وزارة التعليم العالي والبحث العلمي",
         "directoryId": "source-26",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13319,7 +13287,7 @@
         "name": "وزارة التعليم العالي والبحث العلمي",
         "directoryId": "source-27",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13329,7 +13297,7 @@
         "name": "الجامعة الأمريكية في بيروت",
         "directoryId": "source-28",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13339,7 +13307,7 @@
         "name": "جامعة بيرزيت",
         "directoryId": "source-29",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13349,7 +13317,7 @@
         "name": "جامعة الخرطوم",
         "directoryId": "source-30",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13359,7 +13327,7 @@
         "name": "جامعة صنعاء",
         "directoryId": "source-31",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13369,7 +13337,7 @@
         "name": "جامعة طرابلس",
         "directoryId": "source-32",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13379,7 +13347,7 @@
         "name": "جامعة نواكشوط",
         "directoryId": "source-33",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13388,20 +13356,20 @@
         "id": "source-34",
         "name": "Somali National University",
         "directoryId": "source-34",
-        "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
-        "method": "RSS",
-        "message": "خلاصة معلنة في موقع الجهة",
-        "items": 9
+        "ok": false,
+        "checkedAt": "2026-12-27T10:27:34.697Z",
+        "method": "اكتشاف",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
+        "items": 0
       },
       {
         "id": "source-35",
         "name": "Université de Djibouti",
         "directoryId": "source-35",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
-        "method": "RSS",
-        "message": "الخلاصة المعلنة فارغة أو غير متاحة",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
+        "method": "اكتشاف",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
       },
       {
@@ -13409,9 +13377,9 @@
         "name": "NASA",
         "directoryId": "source-36",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
-        "method": "RSS",
-        "message": "الخلاصة المعلنة فارغة أو غير متاحة",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
+        "method": "اكتشاف",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
       },
       {
@@ -13419,7 +13387,7 @@
         "name": "NASA JPL",
         "directoryId": "source-37",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13429,7 +13397,7 @@
         "name": "NSF",
         "directoryId": "source-38",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "صفحة الأخبار الرسمية",
         "message": "أخبار مؤرخة من صفحة الجهة",
         "items": 1
@@ -13439,7 +13407,7 @@
         "name": "MIT News",
         "directoryId": "source-39",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13449,7 +13417,7 @@
         "name": "ScienceDaily",
         "directoryId": "source-40",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة معلنة في موقع الجهة",
         "items": 12
@@ -13459,7 +13427,7 @@
         "name": "APS",
         "directoryId": "source-42",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13469,7 +13437,7 @@
         "name": "AMS",
         "directoryId": "source-43",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13479,7 +13447,7 @@
         "name": "SIAM",
         "directoryId": "source-44",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13489,7 +13457,7 @@
         "name": "NOAA",
         "directoryId": "source-45",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13499,7 +13467,7 @@
         "name": "USGS",
         "directoryId": "source-46",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13509,7 +13477,7 @@
         "name": "EurekAlert!",
         "directoryId": "source-47",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13519,7 +13487,7 @@
         "name": "Stanford News",
         "directoryId": "source-48",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13529,7 +13497,7 @@
         "name": "National Research Council",
         "directoryId": "source-51",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13539,7 +13507,7 @@
         "name": "Canadian Space Agency",
         "directoryId": "source-52",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13549,7 +13517,7 @@
         "name": "McGill University",
         "directoryId": "source-53",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13559,7 +13527,7 @@
         "name": "Nature",
         "directoryId": "source-54",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13569,7 +13537,7 @@
         "name": "Royal Society",
         "directoryId": "source-55",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13579,17 +13547,17 @@
         "name": "New Scientist",
         "directoryId": "source-56",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة معلنة في صفحة أخبار الجهة",
-        "items": 4
+        "items": 3
       },
       {
         "id": "source-57",
         "name": "BBC Science",
         "directoryId": "source-57",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13599,7 +13567,7 @@
         "name": "Oxford University",
         "directoryId": "source-58",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13609,7 +13577,7 @@
         "name": "Cambridge University",
         "directoryId": "source-59",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13619,7 +13587,7 @@
         "name": "SciDev.Net",
         "directoryId": "source-60",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة المعلنة فارغة أو غير متاحة",
         "items": 0
@@ -13629,7 +13597,7 @@
         "name": "Max Planck Society",
         "directoryId": "source-61",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13639,7 +13607,7 @@
         "name": "Fraunhofer",
         "directoryId": "source-62",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة معلنة في موقع الجهة",
         "items": 4
@@ -13649,7 +13617,7 @@
         "name": "Helmholtz",
         "directoryId": "source-63",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13659,7 +13627,7 @@
         "name": "DLR",
         "directoryId": "source-64",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13669,7 +13637,7 @@
         "name": "CNRS",
         "directoryId": "source-65",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13679,7 +13647,7 @@
         "name": "CEA",
         "directoryId": "source-66",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة المعلنة فارغة أو غير متاحة",
         "items": 0
@@ -13689,7 +13657,7 @@
         "name": "CERN",
         "directoryId": "source-68",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة المعلنة فارغة أو غير متاحة",
         "items": 0
@@ -13699,9 +13667,9 @@
         "name": "ETH Zurich",
         "directoryId": "source-69",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
+        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
       },
       {
@@ -13709,7 +13677,7 @@
         "name": "EPFL",
         "directoryId": "source-70",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة المعلنة فارغة أو غير متاحة",
         "items": 0
@@ -13719,9 +13687,9 @@
         "name": "CNR",
         "directoryId": "source-71",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
       },
       {
@@ -13729,7 +13697,7 @@
         "name": "CSIC",
         "directoryId": "source-73",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13739,7 +13707,7 @@
         "name": "FCT",
         "directoryId": "source-74",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13749,7 +13717,7 @@
         "name": "NWO",
         "directoryId": "source-75",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13759,7 +13727,7 @@
         "name": "KU Leuven",
         "directoryId": "source-76",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13769,7 +13737,7 @@
         "name": "Research Council of Norway",
         "directoryId": "source-77",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13779,7 +13747,7 @@
         "name": "Karolinska Institutet",
         "directoryId": "source-78",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13789,7 +13757,7 @@
         "name": "University of Helsinki",
         "directoryId": "source-79",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13799,7 +13767,7 @@
         "name": "University of Copenhagen",
         "directoryId": "source-80",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13809,7 +13777,7 @@
         "name": "Research Ireland",
         "directoryId": "source-81",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13819,7 +13787,7 @@
         "name": "Austrian Academy of Sciences",
         "directoryId": "source-82",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13829,7 +13797,7 @@
         "name": "Polish Academy of Sciences",
         "directoryId": "source-83",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13839,9 +13807,9 @@
         "name": "Czech Academy of Sciences",
         "directoryId": "source-84",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
       },
       {
@@ -13849,9 +13817,9 @@
         "name": "National Observatory of Athens",
         "directoryId": "source-85",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
-        "method": "اكتشاف",
-        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
+        "method": "RSS",
+        "message": "الخلاصة المعلنة فارغة أو غير متاحة",
         "items": 0
       },
       {
@@ -13859,7 +13827,7 @@
         "name": "TÜBİTAK",
         "directoryId": "source-86",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13869,7 +13837,7 @@
         "name": "Russian Academy of Sciences",
         "directoryId": "source-87",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13879,7 +13847,7 @@
         "name": "National Academy of Sciences of Ukraine",
         "directoryId": "source-88",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13889,7 +13857,7 @@
         "name": "JAXA",
         "directoryId": "source-89",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13899,7 +13867,7 @@
         "name": "RIKEN",
         "directoryId": "source-90",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13909,7 +13877,7 @@
         "name": "University of Tokyo",
         "directoryId": "source-92",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13919,9 +13887,9 @@
         "name": "Chinese Academy of Sciences",
         "directoryId": "source-93",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
       },
       {
@@ -13929,9 +13897,9 @@
         "name": "Tsinghua University",
         "directoryId": "source-94",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
       },
       {
@@ -13939,9 +13907,9 @@
         "name": "Peking University",
         "directoryId": "source-95",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
+        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
       },
       {
@@ -13949,7 +13917,7 @@
         "name": "KAIST",
         "directoryId": "source-96",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13959,7 +13927,7 @@
         "name": "Institute for Basic Science",
         "directoryId": "source-97",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13969,7 +13937,7 @@
         "name": "ISRO",
         "directoryId": "source-98",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -13979,7 +13947,7 @@
         "name": "CSIR India",
         "directoryId": "source-99",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13989,7 +13957,7 @@
         "name": "IISc",
         "directoryId": "source-100",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -13999,7 +13967,7 @@
         "name": "National Council of Educational Research and Training",
         "directoryId": "source-101",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14009,7 +13977,7 @@
         "name": "HEC Pakistan",
         "directoryId": "source-102",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14019,7 +13987,7 @@
         "name": "BCSIR",
         "directoryId": "source-103",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14029,7 +13997,7 @@
         "name": "National Science Foundation Sri Lanka",
         "directoryId": "source-104",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14039,7 +14007,7 @@
         "name": "NAST",
         "directoryId": "source-105",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14049,7 +14017,7 @@
         "name": "A*STAR",
         "directoryId": "source-106",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14059,7 +14027,7 @@
         "name": "Academy of Sciences Malaysia",
         "directoryId": "source-108",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14069,7 +14037,7 @@
         "name": "MOSTI",
         "directoryId": "source-109",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة المعلنة فارغة أو غير متاحة",
         "items": 0
@@ -14079,7 +14047,7 @@
         "name": "BRIN",
         "directoryId": "source-110",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14089,7 +14057,7 @@
         "name": "NSTDA",
         "directoryId": "source-111",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14099,7 +14067,7 @@
         "name": "DOST",
         "directoryId": "source-112",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14109,7 +14077,7 @@
         "name": "VAST",
         "directoryId": "source-113",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14119,7 +14087,7 @@
         "name": "Academia Sinica",
         "directoryId": "source-114",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14129,7 +14097,7 @@
         "name": "HKUST",
         "directoryId": "source-115",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14139,7 +14107,7 @@
         "name": "Nazarbayev University",
         "directoryId": "source-116",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14149,7 +14117,7 @@
         "name": "Academy of Sciences Uzbekistan",
         "directoryId": "source-117",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14159,7 +14127,7 @@
         "name": "CSIRO",
         "directoryId": "source-118",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14169,7 +14137,7 @@
         "name": "Australian Academy of Science",
         "directoryId": "source-119",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14179,7 +14147,7 @@
         "name": "Australian National University",
         "directoryId": "source-120",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14189,7 +14157,7 @@
         "name": "Royal Society Te Apārangi",
         "directoryId": "source-121",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14199,7 +14167,7 @@
         "name": "Science Learning Hub",
         "directoryId": "source-122",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14209,7 +14177,7 @@
         "name": "University of the South Pacific",
         "directoryId": "source-123",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14219,7 +14187,7 @@
         "name": "CNPq",
         "directoryId": "source-125",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14229,7 +14197,7 @@
         "name": "Fiocruz",
         "directoryId": "source-126",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14239,7 +14207,7 @@
         "name": "CONICET",
         "directoryId": "source-127",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "الخلاصة المعلنة فارغة أو غير متاحة",
         "items": 0
@@ -14249,7 +14217,7 @@
         "name": "ANID",
         "directoryId": "source-128",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة معلنة في موقع الجهة",
         "items": 5
@@ -14259,7 +14227,7 @@
         "name": "UNAM",
         "directoryId": "source-129",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14269,7 +14237,7 @@
         "name": "Minciencias",
         "directoryId": "source-130",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14279,7 +14247,7 @@
         "name": "CONCYTEC",
         "directoryId": "source-131",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14289,7 +14257,7 @@
         "name": "ANII",
         "directoryId": "source-132",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14299,7 +14267,7 @@
         "name": "Escuela Politécnica Nacional",
         "directoryId": "source-133",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14309,7 +14277,7 @@
         "name": "Universidad de Costa Rica",
         "directoryId": "source-134",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14319,7 +14287,7 @@
         "name": "CSIR South Africa",
         "directoryId": "source-135",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14329,7 +14297,7 @@
         "name": "NRF",
         "directoryId": "source-136",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة معلنة في موقع الجهة",
         "items": 8
@@ -14339,9 +14307,9 @@
         "name": "University of Cape Town",
         "directoryId": "source-137",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
       },
       {
@@ -14349,7 +14317,7 @@
         "name": "icipe",
         "directoryId": "source-138",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14359,7 +14327,7 @@
         "name": "African Academy of Sciences",
         "directoryId": "source-139",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14369,9 +14337,9 @@
         "name": "Addis Ababa University",
         "directoryId": "source-140",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
+        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
       },
       {
@@ -14379,7 +14347,7 @@
         "name": "University of Ghana",
         "directoryId": "source-142",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14389,7 +14357,7 @@
         "name": "Université Cheikh Anta Diop",
         "directoryId": "source-143",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14399,9 +14367,9 @@
         "name": "University of Rwanda",
         "directoryId": "source-144",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
+        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
       },
       {
@@ -14409,7 +14377,7 @@
         "name": "Makerere University",
         "directoryId": "source-145",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14419,7 +14387,7 @@
         "name": "University of Dar es Salaam",
         "directoryId": "source-146",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14429,9 +14397,9 @@
         "name": "University of Botswana",
         "directoryId": "source-147",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
-        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
+        "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
       },
       {
@@ -14439,9 +14407,9 @@
         "name": "University of Namibia",
         "directoryId": "source-148",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
-        "method": "اكتشاف",
-        "message": "الموقع غير متاح آليًا أو يرفض الجلب",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
+        "method": "RSS",
+        "message": "الخلاصة المعلنة فارغة أو غير متاحة",
         "items": 0
       },
       {
@@ -14449,7 +14417,7 @@
         "name": "University of Zambia",
         "directoryId": "source-149",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14459,7 +14427,7 @@
         "name": "University of Mauritius",
         "directoryId": "source-150",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14469,7 +14437,7 @@
         "name": "UNESCO",
         "directoryId": "source-151",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14479,7 +14447,7 @@
         "name": "UNICEF",
         "directoryId": "source-152",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14489,7 +14457,7 @@
         "name": "OECD Education",
         "directoryId": "source-153",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14499,7 +14467,7 @@
         "name": "UNEP",
         "directoryId": "source-154",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14509,7 +14477,7 @@
         "name": "WHO",
         "directoryId": "source-155",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14519,7 +14487,7 @@
         "name": "IEA",
         "directoryId": "source-156",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14529,7 +14497,7 @@
         "name": "IRENA",
         "directoryId": "source-157",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14539,7 +14507,7 @@
         "name": "ESA",
         "directoryId": "source-158",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14549,7 +14517,7 @@
         "name": "ESO",
         "directoryId": "source-159",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة معلنة في موقع الجهة",
         "items": 2
@@ -14559,7 +14527,7 @@
         "name": "IPCC",
         "directoryId": "source-161",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14569,7 +14537,7 @@
         "name": "World Bank Education",
         "directoryId": "source-162",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14579,7 +14547,7 @@
         "name": "الإيسيسكو",
         "directoryId": "source-163",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14589,7 +14557,7 @@
         "name": "الألكسو",
         "directoryId": "source-164",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14599,7 +14567,7 @@
         "name": "CABI",
         "directoryId": "source-165",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14609,7 +14577,7 @@
         "name": "FAO",
         "directoryId": "source-166",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "الموقع غير متاح آليًا أو يرفض الجلب",
         "items": 0
@@ -14619,7 +14587,7 @@
         "name": "المكتب الإعلامي لحكومة أبوظبي — التعليم",
         "directoryId": "source-167",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة معلنة في موقع الجهة",
         "items": 12
@@ -14629,7 +14597,7 @@
         "name": "UNESCO-UNEVOC",
         "directoryId": "source-168",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
@@ -14639,7 +14607,7 @@
         "name": "جامعة صحار",
         "directoryId": "source-169",
         "ok": true,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "RSS",
         "message": "خلاصة معلنة في موقع الجهة",
         "items": 10
@@ -14649,7 +14617,7 @@
         "name": "جريدة عُمان",
         "directoryId": "source-170",
         "ok": false,
-        "checkedAt": "2026-12-27T02:39:57.855Z",
+        "checkedAt": "2026-12-27T10:27:34.697Z",
         "method": "اكتشاف",
         "message": "لم تُكتشف خلاصة أو أخبار ذات تاريخ نشر",
         "items": 0
